@@ -1859,7 +1859,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nour boarding house receives visitors of many dispositions, and i have learned that what one guest finds delightful another may consider an unnecessary intrusion. one gentleman likes his curtains open at sunrise; another has asked that the daylight be kept at a respectful distance.\n\nnevertheless, i believe there are certain small attentions that can make a stranger feel genuinely welcome.\n\ni would dearly like to improve our customs of receiving and accommodating guests, with particular regard for their comfort and independence.\n\nwould you put together a few thoughtful gestures or arrangements for a guest's stay, allowing room for different habits and preferences ?",
+    "text": "esteemed correspondent,\n\nour boarding house receives visitors of many dispositions, and i have learned that what one guest finds delightful another may consider an unnecessary intrusion. one gentleman likes his curtains open at sunrise ; another has asked that the daylight be kept at a respectful distance.\n\nnevertheless, i believe there are certain small attentions that can make a stranger feel genuinely welcome.\n\ni would dearly like to improve our customs of receiving and accommodating guests, with particular regard for their comfort and independence.\n\nwould you put together a few thoughtful gestures or arrangements for a guest's stay, allowing room for different habits and preferences ?",
     "signature": "the proprietor of a modest boarding house"
   },
   {
@@ -4167,7 +4167,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear ingenious friend,",
-    "text": "dear ingenious friend,\n\ni have spent years making serviceable canvas tents, but lately my customers have begun requesting shelters with rather more personality. one would like a reading nook; another wishes to sit upright without brushing the roof with her bonnet.\n\nmight you design a small camping shelter that is practical to carry and pitch, yet possesses some charming or unusual feature ? i should welcome a sketch of its shape and an explanation of how it is arranged.\n\nthere is no need to invent a palace. canvas has its limits.\n\na tentmaker acquainted with those limits",
+    "text": "dear ingenious friend,\n\ni have spent years making serviceable canvas tents, but lately my customers have begun requesting shelters with rather more personality. one would like a reading nook ; another wishes to sit upright without brushing the roof with her bonnet.\n\nmight you design a small camping shelter that is practical to carry and pitch, yet possesses some charming or unusual feature ? i should welcome a sketch of its shape and an explanation of how it is arranged.\n\nthere is no need to invent a palace. canvas has its limits.\n\na tentmaker acquainted with those limits",
     "signature": "a tentmaker acquainted with those limits"
   },
   {
@@ -4209,7 +4209,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dearest correspondent,",
-    "text": "dearest correspondent,\n\nmy sister and i have been given three days for a little journey, and have spent most of the morning disagreeing about where to go. she wants picturesque villages; i want open countryside; we both insist upon a proper bakery.\n\nwould you plan a short road trip that might satisfy two travellers with different tastes ? you may choose the region, the stopping places, and the small pleasures of each day.\n\nwe are perfectly willing to take turns choosing the music.\n\none of two hopeful travellers",
+    "text": "dearest correspondent,\n\nmy sister and i have been given three days for a little journey, and have spent most of the morning disagreeing about where to go. she wants picturesque villages ; i want open countryside ; we both insist upon a proper bakery.\n\nwould you plan a short road trip that might satisfy two travellers with different tastes ? you may choose the region, the stopping places, and the small pleasures of each day.\n\nwe are perfectly willing to take turns choosing the music.\n\none of two hopeful travellers",
     "signature": "one of two hopeful travellers"
   },
   {
