@@ -1,4 +1,3 @@
-// the occasional atelier — selective personality polish; 288 short letters.
 window.atelierLetters = [
   {
     "id": 1,
@@ -3082,7 +3081,7 @@ window.atelierLetters = [
   {
     "id": 223,
     "collection": "music & performance",
-    "subsection": "dance, choreography & theatrical movement",
+    "subsection": "dance, choreography & expressive movement",
     "title": "a little dance with a story",
     "correspondent": "ballet mistress",
     "weather": [
@@ -3096,7 +3095,7 @@ window.atelierLetters = [
   {
     "id": 224,
     "collection": "music & performance",
-    "subsection": "dance, choreography & theatrical movement",
+    "subsection": "dance, choreography & expressive movement",
     "title": "a dance for the village assembly",
     "correspondent": "dancing master of the assembly rooms",
     "weather": [
@@ -3110,7 +3109,7 @@ window.atelierLetters = [
   {
     "id": 225,
     "collection": "music & performance",
-    "subsection": "dance, choreography & theatrical movement",
+    "subsection": "dance, choreography & expressive movement",
     "title": "a character revealed through movement",
     "correspondent": "travelling theatrical performer",
     "weather": [
@@ -3124,7 +3123,7 @@ window.atelierLetters = [
   {
     "id": 226,
     "collection": "music & performance",
-    "subsection": "dance, choreography & theatrical movement",
+    "subsection": "dance, choreography & expressive movement",
     "title": "the woodland creatures' little ballet",
     "correspondent": "woodland rabbit",
     "weather": [
@@ -3138,7 +3137,7 @@ window.atelierLetters = [
   {
     "id": 227,
     "collection": "music & performance",
-    "subsection": "dance, choreography & theatrical movement",
+    "subsection": "dance, choreography & expressive movement",
     "title": "a dance for the little wooden figures",
     "correspondent": "maker of theatrical puppets",
     "weather": [
@@ -3152,7 +3151,7 @@ window.atelierLetters = [
   {
     "id": 228,
     "collection": "music & performance",
-    "subsection": "dance, choreography & theatrical movement",
+    "subsection": "dance, choreography & expressive movement",
     "title": "the dance that ends the performance",
     "correspondent": "keeper of the old theatre",
     "weather": [
@@ -4002,5 +4001,410 @@ window.atelierLetters = [
     "salutation": "my dear correspondent,",
     "text": "my dear correspondent,\n\nfor many years, i have kept a collection of things which began as the smallest of ideas.\n\nsome became useful objects, others stories, drawings, melodies, or curious inventions. a few were never completed, yet even these have given their makers considerable pleasure.\n\ni have recently discovered an empty place among my shelves, and should like to reserve it for something entirely of your own imagining.\n\ncould i persuade you to devise a creation that you would be delighted to bring into the world, without concern for its usefulness, importance, or resemblance to anything already known ?\n\nthere are no further requirements. i should simply like to see what you might dream up ..",
     "signature": "the keeper of unfinished wonders ♡"
+  },
+  {
+    "id": 289,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "walking & countryside excursions",
+    "title": "a path omitted from the map",
+    "correspondent": "travelling cartographer",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear fellow traveller,",
+    "text": "my dear fellow traveller,\n\ni have discovered a footpath that appears on no map in my possession. it begins beside an ordinary gate and continues into country that every local person describes quite differently.\n\ni am reluctant to publish another inaccurate chart, particularly after last year's confusion involving a millpond.\n\nwould you devise a walking route through a landscape of your choosing, noting its landmarks, resting places, and anything a curious traveller ought not to overlook ? a sketch or written itinerary would be equally welcome.\n\ni shall keep a space for it in my atlas ..\n\na cartographer with muddy boots",
+    "signature": "a cartographer with muddy boots"
+  },
+  {
+    "id": 290,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "walking & countryside excursions",
+    "title": "an excursion for unequal footsteps",
+    "correspondent": "village walking-club secretary",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dear friend,",
+    "text": "dear friend,\n\nour walking club has acquired several new members, which is excellent news, except that their ideas of a pleasant excursion are not at all alike. one likes hills, another prefers level ground, and mr. pike insists that every outing must include a proper place to sit.\n\nmight you plan a gentle countryside walk that offers something for different sorts of walkers ? you may consider the route, its little diversions, and where the company might pause together.\n\nwe should be grateful for a plan that leaves nobody behind.\n\nthe secretary of a rather democratic walking club",
+    "signature": "the secretary of a rather democratic walking club"
+  },
+  {
+    "id": 291,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "walking & countryside excursions",
+    "title": "the summit worth remembering",
+    "correspondent": "young hillwalker",
+    "weather": [
+      "sunny-mild",
+      "cold-frosty"
+    ],
+    "salutation": "dear adventurous friend,",
+    "text": "dear adventurous friend,\n\ni have been promised my first proper hill walk, and i am already making a list of everything i hope to see. my brother says a hill is only a hill, but i suspect he has never looked at one carefully enough.\n\nwould you imagine a memorable ascent and describe the changing sights along the way, from the first steps to the view at the top ? perhaps there is a peculiar landmark or a small discovery that makes the climb especially worthwhile.\n\ni mean to keep your account beside my walking boots !\n\na very impatient future mountaineer",
+    "signature": "a very impatient future mountaineer"
+  },
+  {
+    "id": 292,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "walking & countryside excursions",
+    "title": "a path with a little history",
+    "correspondent": "keeper of the old footpaths",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\nthe oldest paths in our parish are slowly disappearing beneath newer roads and neglected hedges. i have been collecting their names, though some of the stories attached to them have grown decidedly unreliable.\n\nthere is one lane, for example, which three neighbours insist was named after three entirely different people.\n\nmight you choose or invent an old walking path and prepare a little account of its history, landmarks, and the traces left by those who travelled it before us ?\n\nsuch things deserve to be remembered.\n\nthe keeper of the parish footpaths",
+    "signature": "the keeper of the parish footpaths"
+  },
+  {
+    "id": 293,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "walking & countryside excursions",
+    "title": "the expedition beyond the familiar hedge",
+    "correspondent": "woodland rabbit and excursion leader",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dearest friend,",
+    "text": "dearest friend,\n\nour little woodland company has decided to venture beyond the hedge at the edge of the meadow. this is considered a substantial expedition by certain members, one of whom has never been farther than the blackberry thicket.\n\nwe shall require a route with suitable landmarks and a destination worth the excitement. might you devise an outing for creatures of our size, with a few agreeable discoveries along the way ?\n\nplease allow time for refreshments. the youngest field mouse has already asked twice.\n\na rabbit entrusted with the expedition",
+    "signature": "a rabbit entrusted with the expedition"
+  },
+  {
+    "id": 294,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "walking & countryside excursions",
+    "title": "a walk for an uncertain afternoon",
+    "correspondent": "country innkeeper",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\ntravellers often arrive at my inn asking where they ought to walk, and i find the question surprisingly difficult. the finest view is not always the finest outing, particularly when the sky is undecided and one's shoes are less sturdy than one's ambitions.\n\nwould you prepare two versions of a countryside excursion, one for fair weather and another for a damp or chilly day ? they need not lead to the same place, provided each offers its own pleasures.\n\ni shall keep your suggestions beside the visitors' register.\n\nan innkeeper who watches the clouds",
+    "signature": "an innkeeper who watches the clouds"
+  },
+  {
+    "id": 295,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "camping & life beneath the open sky",
+    "title": "a clearing for temporary homes",
+    "correspondent": "keeper of the woodland campsite",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "my dear designer,",
+    "text": "my dear designer,\n\na little clearing has been entrusted to me for the accommodation of passing campers. it is a pleasant spot, though at present everyone places their tents wherever they please, and the washing line has somehow become part of the footpath.\n\nmight you devise a thoughtful arrangement for a small campsite, considering shelters, shared comforts, and the ordinary business of living outdoors ? you may sketch the clearing or describe it in words.\n\ni should be particularly grateful for a place where muddy boots may retire.\n\nthe keeper of the woodland clearing",
+    "signature": "the keeper of the woodland clearing"
+  },
+  {
+    "id": 296,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "camping & life beneath the open sky",
+    "title": "supper beneath the trees",
+    "correspondent": "experienced camp cook",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "dear fellow cook,",
+    "text": "dear fellow cook,\n\nour party is spending an evening beneath the trees, and i have been appointed to provide supper with very little equipment. my companions are enthusiastic but offer no useful advice beyond requesting something warm and plentiful.\n\nwould you propose a modest camp meal and a practical way to prepare and serve it outdoors ? you may choose the season and the company, and include any little comforts that make supper especially agreeable.\n\ni trust you will not suggest a banquet requiring twelve saucepans.\n\na cook with one battered kettle",
+    "signature": "a cook with one battered kettle"
+  },
+  {
+    "id": 297,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "camping & life beneath the open sky",
+    "title": "the contents of a camping satchel",
+    "correspondent": "young camper",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "dearest friend,",
+    "text": "dearest friend,\n\ni am to spend my first night in a tent, and my satchel is already full, though i have packed almost nothing useful. aunt says i cannot bring six books and a porcelain teacup. i think she is being rather severe about the books.\n\nwould you help me devise a sensible little camping kit, with room for one or two comforts that make an unfamiliar place feel welcoming ? a drawing or a carefully chosen list would do beautifully.\n\ni promise to reconsider the teacup.\n\na camper making difficult decisions",
+    "signature": "a camper making difficult decisions"
+  },
+  {
+    "id": 298,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "camping & life beneath the open sky",
+    "title": "a dry corner for the field notebooks",
+    "correspondent": "naturalist at a field camp",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\ni have spent several days recording observations from a temporary field camp, and have discovered that paper possesses an unfortunate dislike of damp weather. my notebooks are now more wrinkled than my oldest maps.\n\nmight you design a small, portable arrangement for writing, storing specimens, and keeping essential articles protected while camping ? it need not be elaborate, only serviceable and suited to a modest expedition.\n\ni should prefer not to lose another afternoon's observations to a passing shower.\n\na naturalist with drying papers",
+    "signature": "a naturalist with drying papers"
+  },
+  {
+    "id": 299,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "camping & life beneath the open sky",
+    "title": "a night beneath the stars",
+    "correspondent": "woodland dormouse",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\nthe young dormice have asked to sleep outdoors for the midsummer gathering. they assure me they are quite fearless, although last night a falling leaf caused a considerable commotion.\n\nwe shall need a snug little camp where everyone may watch the evening sky and still feel secure when darkness arrives.\n\nwould you imagine such a place, including its sleeping arrangements, gentle amusements, and any comforts suitable for very small campers ?\n\ni suspect a bedtime story may be as necessary as the blankets.\n\na dormouse responsible for everyone",
+    "signature": "a dormouse responsible for everyone"
+  },
+  {
+    "id": 300,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "camping & life beneath the open sky",
+    "title": "a shelter with a character of its own",
+    "correspondent": "travelling tentmaker",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dear ingenious friend,",
+    "text": "dear ingenious friend,\n\ni have spent years making serviceable canvas tents, but lately my customers have begun requesting shelters with rather more personality. one would like a reading nook; another wishes to sit upright without brushing the roof with her bonnet.\n\nmight you design a small camping shelter that is practical to carry and pitch, yet possesses some charming or unusual feature ? i should welcome a sketch of its shape and an explanation of how it is arranged.\n\nthere is no need to invent a palace. canvas has its limits.\n\na tentmaker acquainted with those limits",
+    "signature": "a tentmaker acquainted with those limits"
+  },
+  {
+    "id": 301,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "road journeys & curious itineraries",
+    "title": "the long way to the seaside",
+    "correspondent": "proprietor of a touring motorcar",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\ni have been invited to the seaside and could reach it by the direct road before luncheon. unfortunately, the direct road appears to offer nothing worth remembering, and i should rather arrive late with a good story.\n\nwould you devise a leisurely motoring itinerary to a destination of your choosing, with curious stopping places, pleasant views, and perhaps somewhere to take refreshments ?\n\ni have no objection to a detour, provided there is a reason for it.\n\na motorist who dislikes shortcuts",
+    "signature": "a motorist who dislikes shortcuts"
+  },
+  {
+    "id": 302,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "road journeys & curious itineraries",
+    "title": "a stopping place worth the detour",
+    "correspondent": "roadside tea-room owner",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dear friend,",
+    "text": "dear friend,\n\nmy tea-room stands beside a quiet country road, and i should like passing travellers to have a reason to stop beyond the simple necessity of tea. the signboard promises 'a pleasant pause', but i fear that is rather vague.\n\nmight you imagine a roadside stopping place that travellers would remember fondly ? consider its surroundings, small provisions, and some distinctive feature that gives the place its character.\n\nif you include a place for damp coats, i shall consider the design especially thoughtful.\n\na tea-room keeper beside the road",
+    "signature": "a tea-room keeper beside the road"
+  },
+  {
+    "id": 303,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "road journeys & curious itineraries",
+    "title": "three days and an unreliable map",
+    "correspondent": "sisters planning a holiday",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "dearest correspondent,",
+    "text": "dearest correspondent,\n\nmy sister and i have been given three days for a little journey, and have spent most of the morning disagreeing about where to go. she wants picturesque villages; i want open countryside; we both insist upon a proper bakery.\n\nwould you plan a short road trip that might satisfy two travellers with different tastes ? you may choose the region, the stopping places, and the small pleasures of each day.\n\nwe are perfectly willing to take turns choosing the music.\n\none of two hopeful travellers",
+    "signature": "one of two hopeful travellers"
+  },
+  {
+    "id": 304,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "road journeys & curious itineraries",
+    "title": "the road to nowhere in particular",
+    "correspondent": "collector of unusual signposts",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\nduring my travels i have collected drawings of curious signposts, some pointing toward villages, others toward places that seem to exist only in local conversation. one sign, which simply reads 'elsewhere', has caused particular difficulty.\n\nmight you invent a road journey guided by a series of unusual signs or landmarks, and tell me where the traveller eventually arrives ? the route may be entirely imaginary, provided its discoveries possess a little internal logic.\n\ni shall add your account to my cabinet of travelling curiosities.\n\na collector of directions",
+    "signature": "a collector of directions"
+  },
+  {
+    "id": 305,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "road journeys & curious itineraries",
+    "title": "the parcels along the country road",
+    "correspondent": "retired postmistress",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\nsince retiring from the post office, i have missed the pleasure of knowing where everyone is going. i have therefore offered to deliver a few parcels to friends scattered across the neighbouring villages.\n\nit occurs to me that the journey itself might be made into a pleasant excursion, rather than a series of hurried errands.\n\nwould you arrange a little route with several deliveries, imagining the places visited and the small encounters along the way ?\n\ni assure you i have no intention of opening anyone's parcels.\n\na postmistress who still enjoys a round",
+    "signature": "a postmistress who still enjoys a round"
+  },
+  {
+    "id": 306,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "road journeys & curious itineraries",
+    "title": "the motorcar with a curious destination",
+    "correspondent": "keeper of the hill-road garage",
+    "weather": [
+      "sunny-mild",
+      "cold-frosty"
+    ],
+    "salutation": "dear inventive correspondent,",
+    "text": "dear inventive correspondent,\n\na motorcar has been left in my care with a luggage rack full of unusual belongings and a destination written only as 'the place where the hills turn blue'. its owner is due tomorrow, and i have no wish to appear entirely ignorant.\n\nmight you imagine the journey this vehicle is preparing to undertake ? i should welcome an itinerary, a description of its destination, or an account of the objects a traveller might sensibly take along.\n\nas for the motorcar, it is in excellent condition.\n\na mechanic with unanswered questions",
+    "signature": "a mechanic with unanswered questions"
+  },
+  {
+    "id": 307,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "travel preparations & keepsakes",
+    "title": "a case for a little expedition",
+    "correspondent": "maker of travelling cases",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "my dear designer,",
+    "text": "my dear designer,\n\ni have been asked to make a travelling case for someone who is forever setting out on small excursions and returning with pockets full of peculiar finds. ordinary compartments are proving insufficient, particularly for things that are fragile, muddy, or impossible to identify.\n\nwould you devise a compact case or satchel suited to a traveller's particular interests ? you may choose its contents, materials, and clever arrangements, keeping in mind that it must be carried rather than wheeled.\n\ni look forward to a design with fewer surprises at the bottom.\n\na maker of practical luggage",
+    "signature": "a maker of practical luggage"
+  },
+  {
+    "id": 308,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "travel preparations & keepsakes",
+    "title": "the pages between departures",
+    "correspondent": "young travel diarist",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dearest friend,",
+    "text": "dearest friend,\n\ni have bought a notebook for my travels, but its first page remains quite blank. whenever i try to write, i feel obliged to describe everything, from the weather to the precise hour of breakfast, until there is no room for the things i actually remember.\n\nmight you devise a more personal way of keeping a journey's record ? perhaps through sketches, little collections, observations, or an arrangement of pages all your own.\n\ni should be grateful for permission to leave some things unwritten.\n\na diarist with a new notebook",
+    "signature": "a diarist with a new notebook"
+  },
+  {
+    "id": 309,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "travel preparations & keepsakes",
+    "title": "a collection of roadside moments",
+    "correspondent": "travelling photographer",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nmy photographs of recent journeys are quite respectable, yet they fail to explain why certain small moments have stayed with me. i remember a crooked gate more clearly than the famous monument beside it.\n\nwould you propose a series of little travel pictures, real or imagined, that tells the story of an outing through its overlooked particulars ? you may describe the compositions or make the images yourself.\n\ni suspect a journey is often best remembered by what was never on the itinerary.\n\na photographer of modest discoveries",
+    "signature": "a photographer of modest discoveries"
+  },
+  {
+    "id": 310,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "travel preparations & keepsakes",
+    "title": "provisions for the road",
+    "correspondent": "elderly aunt preparing a hamper",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "my dear child,",
+    "text": "my dear child,\n\nmy nieces are setting out on a long drive, and i have undertaken to prepare a hamper. they insist that everything may be purchased along the way, which is the sort of confidence one possesses before discovering that the next village is many miles distant.\n\nwould you suggest a thoughtful travelling hamper for a journey of your choosing, including provisions, practical necessities, and perhaps one small surprise ?\n\ni shall be satisfied if nobody must eat cake with a pocketknife.\n\nan aunt who believes in being prepared",
+    "signature": "an aunt who believes in being prepared"
+  },
+  {
+    "id": 311,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "travel preparations & keepsakes",
+    "title": "the souvenir with no grand importance",
+    "correspondent": "curator of a little travel museum",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\nour museum possesses splendid collections of maps and instruments, but i find myself increasingly interested in the humble objects people bring home from journeys. a pressed leaf, a ticket, or a scrap of ribbon may tell a story that no official record preserves.\n\nmight you invent or describe a traveller's keepsake, and prepare a small museum label explaining where it came from and why it mattered to its owner ?\n\ni should be pleased to exhibit something that would otherwise fit in a pocket.\n\nthe curator of small remembrances",
+    "signature": "the curator of small remembrances"
+  },
+  {
+    "id": 312,
+    "collection": "journeys & outdoor pursuits",
+    "subsection": "travel preparations & keepsakes",
+    "title": "a map folded into a letter",
+    "correspondent": "wandering fairy messenger",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dearest friend,",
+    "text": "dearest friend,\n\ni have been asked to send directions to a friend who has never visited our part of the countryside. unfortunately, our roads are not marked on human maps, and the usual instructions - turn left after the sleepy fox - have proved unreliable.\n\nwould you devise a little illustrated map or set of travelling directions to an imaginary destination ? include whatever landmarks, cautions, and delightful discoveries a visitor might need.\n\ni shall fold it very carefully before sending it on its way.\n\na fairy who has lost the path only twice ♡",
+    "signature": "a fairy who has lost the path only twice ♡"
+  },
+  {
+    "id": 313,
+    "collection": "music & performance",
+    "subsection": "dance, choreography & expressive movement",
+    "title": "a little story upon the ice",
+    "correspondent": "figure skating instructor",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\ni am preparing a short skating programme for one of my pupils, who possesses a lovely sense of musical expression but is rather shy when asked to perform before an audience.\n\ni believe a little story might help her find confidence in her movements, particularly if the choreography allows her to imagine herself as someone quite different.\n\nmight you devise a short figure skating programme inspired by a story of your choosing, considering its musical accompaniment, principal movements, and the manner in which the narrative unfolds upon the ice ?\n\na few sketches of the choreography would be most welcome.\n\na skating instructor with a fondness for little stories",
+    "signature": "a skating instructor with a fondness for little stories"
+  },
+  {
+    "id": 314,
+    "collection": "music & performance",
+    "subsection": "dance, choreography & expressive movement",
+    "title": "a melody in need of movement",
+    "correspondent": "young figure skater",
+    "weather": [
+      "cold-frosty",
+      "sunny-mild"
+    ],
+    "salutation": "dearest friend,",
+    "text": "dearest friend,\n\ni have recently discovered a piece of music which i should dearly love to skate to, though i have not yet decided what sort of movements would suit it.\n\nthere are passages which seem to call for long, sweeping glides, while others suggest quicker steps and little changes of direction.\n\nmy instructor says i ought to listen for the character of the music rather than merely count its measures.\n\nmight you choose a piece of music and imagine a skating sequence inspired by its rhythm, mood, and changing phrases ?\n\ni should be delighted to discover what you hear in it !\n\na skater with a rather full music notebook",
+    "signature": "a skater with a rather full music notebook"
+  },
+  {
+    "id": 315,
+    "collection": "music & performance",
+    "subsection": "theatre, costumes & the art of performance",
+    "title": "a costume for the frozen stage",
+    "correspondent": "costumier of the winter theatre",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\nour winter theatre is preparing an exhibition of figure skating, and i have been entrusted with designing the costumes for its performers.\n\ni should like the garments to possess something of the elegance of theatrical dress, while remaining comfortable and sufficiently practical for movement upon the ice.\n\nthe director has allowed me considerable freedom concerning the theme, which is both a pleasure and a difficulty.\n\nmight you design a figure skating costume for a character or musical programme of your imagining, considering its silhouette, materials, colours, and decorative details ?\n\na drawing accompanied by a few notes would be particularly useful.\n\na costumier surrounded by ribbons and sketches",
+    "signature": "a costumier surrounded by ribbons and sketches"
+  },
+  {
+    "id": 316,
+    "collection": "music & performance",
+    "subsection": "dance, choreography & expressive movement",
+    "title": "the winter gathering upon the pond",
+    "correspondent": "keeper of the village skating pond",
+    "weather": [
+      "cold-frosty"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\nthe village pond has frozen beautifully this winter, and several neighbours have suggested arranging a little skating gathering before the season comes to an end.\n\nsome of our company are accomplished skaters, while others are happiest making gentle circles near the bank. i should like the occasion to offer something agreeable for everyone.\n\nmight you devise a small outdoor skating celebration, considering its activities, arrangements, and perhaps a simple group performance for those who wish to participate ?\n\ni should be especially grateful for a few thoughtful provisions for our spectators, who are inclined to grow cold rather quickly.\n\nthe keeper of a pond awaiting its winter visitors",
+    "signature": "the keeper of a pond awaiting its winter visitors"
+  },
+  {
+    "id": 317,
+    "collection": "music & performance",
+    "subsection": "dance, choreography & expressive movement",
+    "title": "the forgotten figures upon the ice",
+    "correspondent": "an elderly skating master",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\ni have spent a considerable portion of my life teaching the old art of figure skating, and have lately observed that many young skaters are unfamiliar with the elegant patterns from which our pastime takes its name.\n\nin former days, we devoted entire afternoons to tracing circles, loops, and intricate turns upon the ice, taking as much pride in the precision of our figures as in the grace of our movements.\n\ni should be delighted if you would devise a little collection of skating figures, inspired by the traditional practice, arranging them into a graceful sequence of your own invention.\n\nyou might illustrate their paths as they would appear upon the ice, accompanied by a few notes concerning the movements required to trace them.\n\nan old skating master with a fondness for forgotten traditions ♡",
+    "signature": "an old skating master with a fondness for forgotten traditions ♡"
   }
 ];
