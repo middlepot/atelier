@@ -3922,7 +3922,7 @@ window.atelierLetters = [
   {
     "id": 283,
     "collection": "enchantments & imaginary inventions",
-    "subsection": "wishes, wonders & the final extraordinary correspondence",
+    "subsection": "wishes, wonders & extraordinary correspondence",
     "title": "a wish that becomes something beautiful",
     "correspondent": "keeper of the wishing garden",
     "weather": [
@@ -3936,7 +3936,7 @@ window.atelierLetters = [
   {
     "id": 284,
     "collection": "enchantments & imaginary inventions",
-    "subsection": "wishes, wonders & the final extraordinary correspondence",
+    "subsection": "wishes, wonders & extraordinary correspondence",
     "title": "a vessel for something that cannot be kept",
     "correspondent": "collector of fleeting wonders",
     "weather": [
@@ -3950,7 +3950,7 @@ window.atelierLetters = [
   {
     "id": 285,
     "collection": "enchantments & imaginary inventions",
-    "subsection": "wishes, wonders & the final extraordinary correspondence",
+    "subsection": "wishes, wonders & extraordinary correspondence",
     "title": "a wish granted in an unexpected fashion",
     "correspondent": "fairy keeper of the wishing registry",
     "weather": [
@@ -3964,7 +3964,7 @@ window.atelierLetters = [
   {
     "id": 286,
     "collection": "enchantments & imaginary inventions",
-    "subsection": "wishes, wonders & the final extraordinary correspondence",
+    "subsection": "wishes, wonders & extraordinary correspondence",
     "title": "an exhibit from a world that never existed",
     "correspondent": "curator of the museum of impossible things",
     "weather": [
@@ -3978,7 +3978,7 @@ window.atelierLetters = [
   {
     "id": 287,
     "collection": "enchantments & imaginary inventions",
-    "subsection": "wishes, wonders & the final extraordinary correspondence",
+    "subsection": "wishes, wonders & extraordinary correspondence",
     "title": "a gift that could not be purchased",
     "correspondent": "maker of extraordinary gifts",
     "weather": [
@@ -3992,7 +3992,7 @@ window.atelierLetters = [
   {
     "id": 288,
     "collection": "enchantments & imaginary inventions",
-    "subsection": "wishes, wonders & the final extraordinary correspondence",
+    "subsection": "wishes, wonders & extraordinary correspondence",
     "title": "a wonder of your own making",
     "correspondent": "the keeper of unfinished wonders",
     "weather": [
