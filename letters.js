@@ -4742,5 +4742,341 @@ window.atelierLetters = [
     "salutation": "kind correspondent,",
     "text": "kind correspondent,\n\nour refuge sometimes receives very young animals whose care requires prompt professional guidance and careful coordination among volunteers. when one caretaker leaves and another arrives, even the smallest forgotten detail may cause confusion.\n\nmight you devise a clear, reassuring handover sheet for a nursery caring for vulnerable young animals under qualified supervision ? consider contact details, prescribed instructions to be copied accurately, observation notes, cleaning tasks, and the questions that must be passed to the next shift.\n\ni should like it to be easy to read in a hurried moment, yet gentle enough to belong in our little nursery.\n\nthe keeper of the refuge's most important clipboard",
     "signature": "the keeper of the refuge's most important clipboard"
+  },
+  {
+    "id": 342,
+    "collection": "architecture & the decorative arts",
+    "subsection": "houses, architecture & imagined dwellings",
+    "title": "the cottage with an inconvenient staircase",
+    "correspondent": "village architect",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nthe staircase in a little cottage i have been asked to improve rises directly from the front parlour, stealing both daylight and a quite unreasonable portion of the floor. its owner insists that the old banister must remain, and i am inclined to agree.\n\nwould you examine this difficulty through a small floor plan or a few sketches, proposing a more gracious arrangement without sacrificing the cottage’s familiar character ? you may invent the dimensions and the household’s habits, provided the solution considers movement, light, and the ordinary carrying of things upstairs.\n\ni shall be especially interested in what you choose to preserve.\n\nan architect with a troublesome measuring tape",
+    "signature": "an architect with a troublesome measuring tape"
+  },
+  {
+    "id": 343,
+    "collection": "architecture & the decorative arts",
+    "subsection": "houses, architecture & imagined dwellings",
+    "title": "a house facing the sea",
+    "correspondent": "retired lighthouse keeper",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "dear designer,",
+    "text": "dear designer,\n\nafter so many years spent in a lighthouse, i find that i cannot bear the thought of living anywhere without a view of the water. i have acquired a narrow strip of land above the harbour, where the wind is enthusiastic and the morning light is excellent.\n\nmight you devise a modest seaside dwelling for a retired keeper ? consider its outline, the placement of windows, a sheltered entrance, and some sensible defence against the weather. a little elevation and plan would be splendid, though a written description might serve equally well.\n\nplease allow me one good window from which to watch the boats.\n\na keeper who still watches the horizon",
+    "signature": "a keeper who still watches the horizon"
+  },
+  {
+    "id": 344,
+    "collection": "architecture & the decorative arts",
+    "subsection": "houses, architecture & imagined dwellings",
+    "title": "the glasshouse returned to usefulness",
+    "correspondent": "custodian of an old conservatory",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\nthe conservatory at the edge of our grounds has stood empty since the last gardener retired. its ironwork is sound in places and rather less convincing in others, while a splendid tiled floor remains beneath the dust. everyone has proposed demolishing it except me.\n\nwould you prepare a sympathetic scheme for bringing this old glasshouse back into use ? you might draw its elevations, plan a new arrangement of doors and benches, or consider which original features ought to be repaired and retained.\n\ni should like the finished place to feel useful again, rather than merely picturesque.\n\nthe conservatory’s determined defender",
+    "signature": "the conservatory’s determined defender"
+  },
+  {
+    "id": 345,
+    "collection": "architecture & the decorative arts",
+    "subsection": "houses, architecture & imagined dwellings",
+    "title": "the architect’s forgotten turret",
+    "correspondent": "country-house surveyor",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\nthe owners of a country house have discovered that their little corner turret is scarcely used, except by a family of spiders who appear quite satisfied with the arrangement. the stairs are narrow, the windows oddly placed, and the view is delightful.\n\ni have been asked to suggest a new purpose for this architectural curiosity. might you draw or describe an imaginative but reasonably workable conversion ? think about the room’s proportions, how one enters it, what furniture could fit, and how the existing windows might influence its use.\n\nthere is no obligation to evict the spiders in your drawings.\n\na surveyor with a weakness for peculiar rooms",
+    "signature": "a surveyor with a weakness for peculiar rooms"
+  },
+  {
+    "id": 346,
+    "collection": "architecture & the decorative arts",
+    "subsection": "houses, architecture & imagined dwellings",
+    "title": "a dwelling around an old tree",
+    "correspondent": "builder of woodland cottages",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "kind friend,",
+    "text": "kind friend,\n\na family has asked me to design a small woodland retreat upon a clearing occupied by a beautiful old tree. they would rather build around it than disturb its roots, which presents a pleasant architectural puzzle.\n\nwould you devise a dwelling that respects the tree and makes thoughtful use of the surrounding site ? perhaps your design will include a courtyard, an unusual roofline, or a sheltered passage between rooms. consider the approach, the natural light, and the practical separation between building foundations and living roots.\n\ni would welcome a sketch showing the relationship between house and tree.\n\na builder who consults the trees first",
+    "signature": "a builder who consults the trees first"
+  },
+  {
+    "id": 347,
+    "collection": "architecture & the decorative arts",
+    "subsection": "houses, architecture & imagined dwellings",
+    "title": "the house of a particular inhabitant",
+    "correspondent": "keeper of an architectural notebook",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "my dear imaginative architect,",
+    "text": "my dear imaginative architect,\n\ni have been collecting descriptions of houses designed for their occupants rather than for fashion, and one page of my notebook remains stubbornly empty. it is reserved for a resident with an especially particular way of living.\n\nwould you invent such a resident and design a small home around their daily habits ? they might be a painter who follows the light, a bookbinder with a great many tools, or someone of your own invention. show how the plan, windows, storage, and circulation answer the needs you have imagined.\n\na few annotations explaining your choices would make the drawing all the more valuable.\n\na collector of homes and their inhabitants",
+    "signature": "a collector of homes and their inhabitants"
+  },
+  {
+    "id": 348,
+    "collection": "architecture & the decorative arts",
+    "subsection": "interiors, furnishings & decorative schemes",
+    "title": "a parlour for every season",
+    "correspondent": "lady of the changing parlour",
+    "weather": [
+      "sunny-mild",
+      "cold-frosty"
+    ],
+    "salutation": "my dear decorator,",
+    "text": "my dear decorator,\n\nmy sitting room is pleasant enough in spring, but becomes quite cheerless in the darker months. i am not prepared to replace the furniture every season, however much my sister insists that this is the only solution.\n\nwould you devise a decorative scheme that allows one room to change gently through the year ? keep its principal furnishings in place, but consider movable textiles, lighting, colours, and small seasonal arrangements. a pair of sketches or a little sample board would help me see how the same room might acquire two different dispositions.\n\ni trust you will find a more economical answer than my sister’s.\n\na householder in pursuit of four seasons",
+    "signature": "a householder in pursuit of four seasons"
+  },
+  {
+    "id": 349,
+    "collection": "architecture & the decorative arts",
+    "subsection": "interiors, furnishings & decorative schemes",
+    "title": "the wallpaper sample book",
+    "correspondent": "upholsterer with a sample book",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dear correspondent,",
+    "text": "dear correspondent,\n\na decorator has asked for a modest book of wallpaper patterns suitable for rooms of quite different characters. unfortunately, every sample in my present catalogue seems determined to be the grandest in the house.\n\nmight you design a small family of coordinated wallpaper patterns, each intended for a different room ? consider scale, repetition, colour, and the relationship between a patterned wall and the furnishings before it. you may draw individual motifs, make repeating tiles, or assemble a miniature sample book with annotations.\n\ni would be grateful for at least one pattern that knows how to be quiet.\n\nan upholsterer surrounded by roses",
+    "signature": "an upholsterer surrounded by roses"
+  },
+  {
+    "id": 350,
+    "collection": "architecture & the decorative arts",
+    "subsection": "interiors, furnishings & decorative schemes",
+    "title": "the reading room with two windows",
+    "correspondent": "bookseller arranging a reading room",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\ni have rented a narrow room above my bookshop and intend to make it available to readers. there are two windows, an obstinate fireplace, and enough shelving to threaten the comfort of every chair.\n\nwould you propose a furnishing plan for this little reading room ? consider places to sit, the reach of daylight, artificial lighting, accessible shelves, and a quiet corner for someone who prefers to read alone. you may draw a measured arrangement or create a decorative scheme with materials and colours.\n\nabove all, i hope the room will invite people to linger without feeling obliged to purchase anything.\n\na bookseller with more volumes than chairs",
+    "signature": "a bookseller with more volumes than chairs"
+  },
+  {
+    "id": 351,
+    "collection": "architecture & the decorative arts",
+    "subsection": "interiors, furnishings & decorative schemes",
+    "title": "the oddly shaped guest chamber",
+    "correspondent": "interior decorator of a country inn",
+    "weather": [
+      "warm-bright",
+      "rainy-overcast"
+    ],
+    "salutation": "dear resourceful designer,",
+    "text": "dear resourceful designer,\n\none of our inn’s guest chambers has a sloping ceiling, a shallow alcove, and a door positioned exactly where a sensible wardrobe ought to stand. visitors find the room charming until they attempt to unpack.\n\nwould you arrange this difficult little interior so that it feels welcoming and works properly ? perhaps you could design fitted storage, reposition the bed, or make the alcove useful. please consider movement around the furniture, lighting, and a restrained decorative palette appropriate to a country inn.\n\ni am particularly curious whether the awkward alcove might become the room’s best feature.\n\nan innkeeper tired of apologising for the wardrobe",
+    "signature": "an innkeeper tired of apologising for the wardrobe"
+  },
+  {
+    "id": 352,
+    "collection": "architecture & the decorative arts",
+    "subsection": "interiors, furnishings & decorative schemes",
+    "title": "a room restored with restraint",
+    "correspondent": "curator of domestic interiors",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nan old drawing room has come into my care, with faded paint, a handsome mantelpiece, and several layers of decoration belonging to different generations. its owner wishes to restore its dignity without turning it into a museum.\n\nwould you prepare a sympathetic decorative proposal ? choose a period or architectural character to guide your decisions, then consider which existing details deserve preservation and which furnishings might sit comfortably beside them. a mood board, room elevation, or annotated collection of materials would be most useful.\n\ni should be pleased if a little evidence of ordinary life remained visible.\n\na curator who distrusts rooms without footprints",
+    "signature": "a curator who distrusts rooms without footprints"
+  },
+  {
+    "id": 353,
+    "collection": "architecture & the decorative arts",
+    "subsection": "interiors, furnishings & decorative schemes",
+    "title": "the little room for handiwork",
+    "correspondent": "cabinetmaker’s daughter",
+    "weather": [
+      "cold-frosty",
+      "sunny-mild"
+    ],
+    "salutation": "dearest friend,",
+    "text": "dearest friend,\n\nmy mother has finally agreed that the spare corner beside the window might become a place for sewing, drawing, and the repairing of small household articles. the trouble is that each pursuit requires a different collection of things, and the corner is decidedly small.\n\nwould you design a compact creative workspace with suitable storage, a useful work surface, and thoughtful lighting ? perhaps you might invent a piece of transforming furniture or arrange the corner as a tiny interior study.\n\ni should like it to be beautiful, certainly, but beautiful in the manner of things that are actually used.\n\na daughter with a basket of unfinished projects",
+    "signature": "a daughter with a basket of unfinished projects"
+  },
+  {
+    "id": 354,
+    "collection": "architecture & the decorative arts",
+    "subsection": "dollhouses & miniature dwellings",
+    "title": "the dollhouse inherited from aunt florence",
+    "correspondent": "keeper of a family dollhouse",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear restorer,",
+    "text": "my dear restorer,\n\naunt florence has left me her childhood dollhouse, a narrow three-storey building with a faded painted façade and several rooms papered in quite extraordinary patterns. one staircase is missing, and the roof has begun to lift at a corner.\n\nwould you plan a sympathetic restoration of a dollhouse of your own imagining ? decide what should be repaired, reproduced, or left as evidence of its history. you might draw an inventory, prepare a room-by-room scheme, or design a replacement architectural detail at a consistent scale.\n\ni should hate to make it so new that aunt florence would not recognise it.\n\nthe grateful heir of a very small house",
+    "signature": "the grateful heir of a very small house"
+  },
+  {
+    "id": 355,
+    "collection": "architecture & the decorative arts",
+    "subsection": "dollhouses & miniature dwellings",
+    "title": "the townhouse at one-twelfth scale",
+    "correspondent": "miniature architect",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dear fellow designer,",
+    "text": "dear fellow designer,\n\na collector has commissioned a little townhouse and has supplied only two instructions : it must be elegant, and its rooms must be possible to furnish. this second requirement is more troublesome than it sounds when every staircase and doorway consumes precious inches.\n\nwould you devise the principal plan and façade of a miniature townhouse at a scale of your choosing ? think about floor heights, openings, access to the rooms, and the relationship between the miniature building and the furniture it will eventually hold.\n\na carefully labelled elevation would be an excellent beginning.\n\nan architect with a very short ruler",
+    "signature": "an architect with a very short ruler"
+  },
+  {
+    "id": 356,
+    "collection": "architecture & the decorative arts",
+    "subsection": "dollhouses & miniature dwellings",
+    "title": "a room within a box",
+    "correspondent": "maker of little room boxes",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "my dear inventive friend,",
+    "text": "my dear inventive friend,\n\ni have been given a plain wooden box and challenged to make an entire interior within it. the box is not large, but i suspect that a convincing window, a few well-placed furnishings, and a little patience might make it seem considerably deeper.\n\nwould you design a miniature room box inspired by a place you would enjoy visiting ? consider its viewing angle, the arrangement of walls and floor, the scale of its contents, and the use of light or perspective to suggest space. a drawing or cardboard mock-up would be quite sufficient.\n\ni am eager to discover how much atmosphere can fit inside so little timber.\n\na maker of rooms that travel",
+    "signature": "a maker of rooms that travel"
+  },
+  {
+    "id": 357,
+    "collection": "architecture & the decorative arts",
+    "subsection": "dollhouses & miniature dwellings",
+    "title": "the conservatory behind the dollhouse",
+    "correspondent": "gardener of a miniature estate",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dearest correspondent,",
+    "text": "dearest correspondent,\n\nthe little house upon my worktable has a respectable kitchen and an excellent parlour, yet its inhabitants must apparently keep every plant on a windowsill. i have resolved to add a conservatory, although the rear wall offers very little room.\n\nwould you design a miniature glasshouse or garden room to accompany an existing dollhouse ? you may invent the house and choose the scale, but consider how the addition joins the original building, how its glazing might be represented, and where the tiniest plants could stand.\n\nplease leave just enough room for a chair and an afternoon cup of tea.\n\na gardener of very small estates",
+    "signature": "a gardener of very small estates"
+  },
+  {
+    "id": 358,
+    "collection": "architecture & the decorative arts",
+    "subsection": "dollhouses & miniature dwellings",
+    "title": "the folding house for a traveller",
+    "correspondent": "dollhouse joiner",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\na young collector wishes to carry a little dollhouse between two homes. the usual solid construction would be inconvenient, and i have been wondering whether a house might fold or close like a cabinet without damaging its rooms.\n\nwould you devise a portable miniature dwelling, with particular attention to hinges, closures, protected furnishings, and the manner in which its rooms open for play or display ? a sequence of sketches showing the house closed and unfolded would be most helpful.\n\nit must remain a proper little home, even when travelling in the luggage.\n\na joiner with an interest in folding things",
+    "signature": "a joiner with an interest in folding things"
+  },
+  {
+    "id": 359,
+    "collection": "architecture & the decorative arts",
+    "subsection": "dollhouses & miniature dwellings",
+    "title": "the room behind the tiny door",
+    "correspondent": "collector of unusual little houses",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dear imaginative architect,",
+    "text": "dear imaginative architect,\n\nwhile examining an old writing cabinet, i discovered a shallow compartment concealed behind a carved panel. it is just large enough, i think, to contain a miniature room, provided its designer is not extravagant with the furniture.\n\nwould you imagine a secret dwelling or single room hidden within an ordinary household object ? choose its inhabitant, decide how the door is discovered, and plan the interior so that its scale and construction make sense. you might draw a cutaway view or build a little paper model.\n\ni confess that i am especially fond of doors whose existence is not immediately apparent.\n\na collector who always checks behind panels",
+    "signature": "a collector who always checks behind panels"
+  },
+  {
+    "id": 360,
+    "collection": "architecture & the decorative arts",
+    "subsection": "miniature furnishings & little decorative arts",
+    "title": "the cabinetmaker’s smallest commission",
+    "correspondent": "miniature cabinetmaker",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear craftsperson,",
+    "text": "my dear craftsperson,\n\ni have received a request for a writing desk small enough to stand in a dollhouse study, yet complete with drawers and compartments for its owner’s papers. my apprentice insists that a desk so tiny cannot possibly be useful. naturally, i should like to prove him wrong.\n\nwould you design a miniature writing desk at a scale of your choosing ? consider its proportions, materials, joints or construction methods, and which parts might genuinely open. drawings, paper prototypes, or a finished model would all be welcome.\n\nplease do not forget a little space for the inkstand.\n\na cabinetmaker with exceedingly small ambitions",
+    "signature": "a cabinetmaker with exceedingly small ambitions"
+  },
+  {
+    "id": 361,
+    "collection": "architecture & the decorative arts",
+    "subsection": "miniature furnishings & little decorative arts",
+    "title": "curtains for the smallest windows",
+    "correspondent": "seamstress of the miniature theatre",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "dearest correspondent,",
+    "text": "dearest correspondent,\n\nthe miniature drawing room i am furnishing has three windows and not a single curtain. i have a drawer full of beautiful fabric scraps, but many are much too heavy to fall naturally at such a reduced scale.\n\nwould you devise a set of miniature window dressings, paying attention to fabric weight, fullness, hanging methods, and the character of the room ? you might experiment with tiny samples, draw alternative treatments, or make a single carefully finished curtain.\n\ni should be delighted if the windows looked dressed rather than disguised beneath a mountain of lace.\n\na seamstress who measures in whispers",
+    "signature": "a seamstress who measures in whispers"
+  },
+  {
+    "id": 362,
+    "collection": "architecture & the decorative arts",
+    "subsection": "miniature furnishings & little decorative arts",
+    "title": "the miniature bookbinder’s order",
+    "correspondent": "maker of tiny printed things",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\na dollhouse library has acquired its shelves but no books, a situation that seems almost indecent to a bookbinder. the owner would like volumes of different sizes, some plainly bound and others handsome enough to leave upon a reading table.\n\nwould you design a small collection of miniature books ? consider their scale, covers, spines, page blocks, and the impression of a library assembled over many years. they may be functional little books, convincing dummies, or illustrated designs for future making.\n\ni hope at least one volume will appear to have been read very often.\n\na bookbinder of abbreviated editions",
+    "signature": "a bookbinder of abbreviated editions"
+  },
+  {
+    "id": 363,
+    "collection": "architecture & the decorative arts",
+    "subsection": "miniature furnishings & little decorative arts",
+    "title": "an armchair fit for a thimble",
+    "correspondent": "miniature upholsterer",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "kind correspondent,",
+    "text": "kind correspondent,\n\na collector has asked me to upholster a miniature armchair, and i have discovered that the smallest cushions are sometimes the most obstinate. a fabric that looks delicate in the hand may resemble a carpet once placed upon a tiny seat.\n\nwould you design a miniature upholstered chair, considering its frame, padding, fabric pattern, and the thickness of every visible edge ? you may make a prototype, prepare a measured drawing, or experiment with a selection of suitable textiles.\n\ni should be grateful for a chair that looks comfortable without becoming quite as round as a pincushion.\n\nan upholsterer with a magnifying glass",
+    "signature": "an upholsterer with a magnifying glass"
+  },
+  {
+    "id": 364,
+    "collection": "architecture & the decorative arts",
+    "subsection": "miniature furnishings & little decorative arts",
+    "title": "a lamp for the dollhouse parlour",
+    "correspondent": "miniature lighting merchant",
+    "weather": [
+      "cold-frosty",
+      "sunny-mild"
+    ],
+    "salutation": "my dear designer,",
+    "text": "my dear designer,\n\nthe parlour in our miniature house is beautifully furnished but looks rather gloomy after sunset. its owner desires an old-fashioned lamp, preferably one with a graceful shade, though there is scarcely room for a proper candlestick.\n\nwould you design a miniature light fitting inspired by a period or style you admire ? think about the proportions of its base and shade, the materials that might imitate glass or metal, and how it could be displayed safely. a non-working model or drawing would be perfectly acceptable ; any electrical version should use appropriate low-voltage components.\n\ni am hoping for elegance rather than a great blaze of illumination.\n\na merchant of modest little lights",
+    "signature": "a merchant of modest little lights"
+  },
+  {
+    "id": 365,
+    "collection": "architecture & the decorative arts",
+    "subsection": "miniature furnishings & little decorative arts",
+    "title": "the contents of a little cupboard",
+    "correspondent": "keeper of miniature household treasures",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "dear observant friend,",
+    "text": "dear observant friend,\n\ni have made a miniature kitchen cupboard, and it looks quite forlorn with nothing upon its shelves. a home, even a very small one, ought to possess the familiar articles that suggest someone has been living there.\n\nwould you devise a collection of miniature household objects for a room of your choosing ? perhaps crockery, folded linens, sewing things, pantry jars, or another assortment suited to its inhabitants. consider materials, scale, signs of use, and how the objects might be arranged without overcrowding the space.\n\ni should particularly enjoy one little object whose presence tells a story.\n\nthe keeper of a cupboard awaiting its contents",
+    "signature": "the keeper of a cupboard awaiting its contents"
   }
 ];
