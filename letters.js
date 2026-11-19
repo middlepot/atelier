@@ -4406,5 +4406,341 @@ window.atelierLetters = [
     "salutation": "my dear correspondent,",
     "text": "my dear correspondent,\n\ni have spent a considerable portion of my life teaching the old art of figure skating, and have lately observed that many young skaters are unfamiliar with the elegant patterns from which our pastime takes its name.\n\nin former days, we devoted entire afternoons to tracing circles, loops, and intricate turns upon the ice, taking as much pride in the precision of our figures as in the grace of our movements.\n\ni should be delighted if you would devise a little collection of skating figures, inspired by the traditional practice, arranging them into a graceful sequence of your own invention.\n\nyou might illustrate their paths as they would appear upon the ice, accompanied by a few notes concerning the movements required to trace them.\n\nan old skating master with a fondness for forgotten traditions ♡",
     "signature": "an old skating master with a fondness for forgotten traditions ♡"
+  },
+  {
+    "id": 318,
+    "collection": "animal care & companionship",
+    "subsection": "domestic companions & their comforts",
+    "title": "a corner entirely their own",
+    "correspondent": "household companion keeper",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nour old cat has developed the habit of sleeping in the most inconvenient places, although i suspect the fault lies with us for never having offered her a resting place quite to her liking. she prefers warmth, a little privacy, and a view of the household without being obliged to participate in it.\n\nwould you design a comfortable resting corner for an animal companion of your choosing ? consider its particular habits, suitable bedding, the position of the furniture, and how everything might be kept clean.\n\ni should be grateful for a little sketch, especially if it includes the creature's preferred vantage point.\n\na housekeeper whose armchair has been claimed",
+    "signature": "a housekeeper whose armchair has been claimed"
+  },
+  {
+    "id": 319,
+    "collection": "animal care & companionship",
+    "subsection": "domestic companions & their comforts",
+    "title": "the playthings worth keeping",
+    "correspondent": "maker of humble pet toys",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "dear inventive friend,",
+    "text": "dear inventive friend,\n\nmy terrier possesses an entire basket of toys, yet his favourites remain a knotted cloth and a ball that has seen better days. i have begun to wonder whether a good plaything ought to suit the animal's character rather than the owner's taste.\n\nmight you devise a small assortment of safe, durable toys or amusements for a companion animal, describing how each would be used and what natural behaviour it encourages ? you may draw them, make a prototype, or simply prepare designs for a future afternoon of handiwork.\n\nplease remember that curious mouths and paws require rather careful construction.\n\na toy-maker frequently outwitted by a terrier",
+    "signature": "a toy-maker frequently outwitted by a terrier"
+  },
+  {
+    "id": 320,
+    "collection": "animal care & companionship",
+    "subsection": "domestic companions & their comforts",
+    "title": "the garden for curious noses",
+    "correspondent": "caretaker of a small boarding house",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "my dear designer,",
+    "text": "my dear designer,\n\na little dog is coming to stay with us for several weeks, and i should like to make the enclosed garden a pleasant place for her to explore. she enjoys following scents and watching the world, though she must not be able to wander beyond the gate.\n\nwould you plan a modest outdoor enrichment space for a domestic animal of your choosing ? think of secure boundaries, shade, water, interesting textures, quiet places to rest, and activities appropriate to the creature.\n\na labelled plan would help me explain the arrangements to the rest of the household, who are already proposing a fountain.\n\nthe keeper of a very enthusiastic garden committee",
+    "signature": "the keeper of a very enthusiastic garden committee"
+  },
+  {
+    "id": 321,
+    "collection": "animal care & companionship",
+    "subsection": "domestic companions & their comforts",
+    "title": "a gentler passage through the house",
+    "correspondent": "elderly spaniel’s companion",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "kind correspondent,",
+    "text": "kind correspondent,\n\nmy elderly spaniel still likes to follow me from room to room, but polished floors and high steps have become troublesome for him. he is quite determined to remain involved in household affairs, and i should hate to confine him unnecessarily.\n\nmight you examine an imaginary home and propose a few considerate alterations for an ageing animal companion ? perhaps you could draw a room plan, design a simple aid, or prepare a list of changes that preserve both comfort and independence.\n\ni would especially value solutions that are modest, practical, and easy to maintain.\n\na devoted friend to a rather dignified old dog",
+    "signature": "a devoted friend to a rather dignified old dog"
+  },
+  {
+    "id": 322,
+    "collection": "animal care & companionship",
+    "subsection": "domestic companions & their comforts",
+    "title": "the little book of daily attentions",
+    "correspondent": "secretary of the household routine",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dearest correspondent,",
+    "text": "dearest correspondent,\n\nbetween meals, fresh water, brushing, walks, play, and the ordinary cleaning of an animal's belongings, there are more small duties in our household than anyone remembers at once. i should like a system that helps us care consistently without turning affection into an endless timetable.\n\nwould you devise a gentle daily or weekly care ledger for one or several companion animals ? include useful spaces for observations and recurring tasks, and consider how another caretaker might understand it at a glance.\n\nyou may design a page, make a paper booklet, or describe your ideal arrangement.\n\na secretary who has misplaced the grooming brush again",
+    "signature": "a secretary who has misplaced the grooming brush again"
+  },
+  {
+    "id": 323,
+    "collection": "animal care & companionship",
+    "subsection": "domestic companions & their comforts",
+    "title": "the first quiet days",
+    "correspondent": "young woman welcoming a rescue cat",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\nwe shall soon welcome a rescued cat into our home. i am told that she is cautious with unfamiliar people, and i should like her first days to be peaceful rather than crowded with well-meant attention.\n\nmight you prepare a thoughtful settling-in plan for a newly adopted companion animal ? consider a safe retreat, familiar routines, suitable supplies, and ways to let the creature explore at its own pace. you could include a sketch of the first room and a little note for visitors.\n\ni hope our preparations will say, without words, that she is welcome here.\n\na future companion trying not to fuss too much",
+    "signature": "a future companion trying not to fuss too much"
+  },
+  {
+    "id": 324,
+    "collection": "animal care & companionship",
+    "subsection": "farmyard keeping & small husbandry",
+    "title": "the henhouse improvements committee",
+    "correspondent": "keeper of the village hens",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "esteemed correspondent,",
+    "text": "esteemed correspondent,\n\nour hens have called an unofficial meeting, judging by the noise at breakfast, and i fear their complaints may be justified. the nesting places are awkward to clean, the perches could be better arranged, and rain sometimes finds its way into the run.\n\nwould you draw up a modest improvement scheme for a little henhouse and its enclosed yard ? consider dry shelter, fresh air without draughts, secure boundaries, sensible cleaning access, and the ordinary occupations of hens.\n\na sketch with notes would be most useful. the committee has declined to contribute anything but feathers.\n\nthe keeper of six opinionated hens",
+    "signature": "the keeper of six opinionated hens"
+  },
+  {
+    "id": 325,
+    "collection": "animal care & companionship",
+    "subsection": "farmyard keeping & small husbandry",
+    "title": "the goats’ afternoon enclosure",
+    "correspondent": "smallholder with two goats",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "dear correspondent,",
+    "text": "dear correspondent,\n\nour two goats are lively creatures with an unfortunate talent for investigating whatever was not intended for them. i wish to arrange their outdoor enclosure so that they have shelter, safe things to climb, and enough interest to discourage experiments upon the vegetable patch.\n\nmight you devise an enrichment plan for a small group of farm animals, taking account of their natural habits, sturdy materials, and the practical work of keeping the space clean and secure ?\n\ni should be pleased with either a labelled drawing or a written proposal. please do not include the cabbages.\n\na smallholder negotiating with two goats",
+    "signature": "a smallholder negotiating with two goats"
+  },
+  {
+    "id": 326,
+    "collection": "animal care & companionship",
+    "subsection": "farmyard keeping & small husbandry",
+    "title": "the duck yard after the rain",
+    "correspondent": "duck keeper beside the orchard",
+    "weather": [
+      "rainy-overcast",
+      "warm-bright"
+    ],
+    "salutation": "my dear designer,",
+    "text": "my dear designer,\n\nmy ducks regard wet weather as an invitation to celebrate, but their yard becomes a disagreeable muddy affair long after the festivities are over. i would like them to enjoy water and outdoor life without leaving the whole place difficult to tend.\n\nwould you plan a manageable duck enclosure, with attention to clean drinking water, safe access to bathing water, drainage, sheltered resting places, and protection from wandering visitors ?\n\na simple diagram showing where water is supplied and how the yard is cleaned would be particularly helpful.\n\nthe keeper of ducks who have never objected to a puddle",
+    "signature": "the keeper of ducks who have never objected to a puddle"
+  },
+  {
+    "id": 327,
+    "collection": "animal care & companionship",
+    "subsection": "farmyard keeping & small husbandry",
+    "title": "a barn ready for winter",
+    "correspondent": "apprentice to a country dairyman",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "good friend,",
+    "text": "good friend,\n\nthe colder months are approaching, and our little barn must be put in order before the first long spell of rain. the animals require dry resting places, reliable water, and a routine that remains manageable when the weather is unpleasant.\n\nmight you prepare a winter-readiness plan for a small farmyard of your imagining ? choose the animals, then consider bedding storage, ventilation, shelter, safe footing, feeding arrangements, and the daily inspections that ought not to be forgotten.\n\nyou may present your ideas as a checklist, an annotated floor plan, or a page from a farmkeeper's notebook.\n\na dairyman's apprentice with cold fingers",
+    "signature": "a dairyman's apprentice with cold fingers"
+  },
+  {
+    "id": 328,
+    "collection": "animal care & companionship",
+    "subsection": "farmyard keeping & small husbandry",
+    "title": "the register of the little farm",
+    "correspondent": "farmyard record keeper",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "dear orderly correspondent,",
+    "text": "dear orderly correspondent,\n\nour farmyard residents have become rather numerous, and i have been asked to establish a record book that is useful without being burdensome. it ought to tell us who lives where, what each animal requires, and which ordinary duties have been completed.\n\nwould you design a farmyard register for a smallholding ? include pages or columns for individual animals, feeding and cleaning routines, supplies, and observations worth sharing with another caretaker.\n\ni should love a layout that could be copied by hand and kept in the barn, provided the goats cannot reach it.\n\nthe keeper of a ledger with muddy corners",
+    "signature": "the keeper of a ledger with muddy corners"
+  },
+  {
+    "id": 329,
+    "collection": "animal care & companionship",
+    "subsection": "farmyard keeping & small husbandry",
+    "title": "shade at the edge of the meadow",
+    "correspondent": "caretaker of the orchard paddock",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nthe orchard paddock is pleasant in spring, but its sunny stretches offer too little shelter during the warmest afternoons. i should like to improve it before our small flock spends another summer there.\n\nmight you devise a practical arrangement of shade, water, resting places, and safe boundaries for grazing animals of your choosing ? consider the direction of the sun, the animals' ordinary behaviour, and how a caretaker might reach each part of the space for inspection.\n\na little seasonal plan, showing what changes through the year, would be most welcome.\n\nthe caretaker of a paddock in need of a tree",
+    "signature": "the caretaker of a paddock in need of a tree"
+  },
+  {
+    "id": 330,
+    "collection": "animal care & companionship",
+    "subsection": "fostering, rescue & convalescent comforts",
+    "title": "the room for temporary residents",
+    "correspondent": "village animal fosterer",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\na small animal in need of temporary lodging is expected tomorrow, and i must prepare a room that offers safety and calm rather than a bewildering abundance of comforts. every newcomer arrives with a different history, and some need a great deal of time before they feel at ease.\n\nwould you design a quiet foster space for a domestic animal of your choosing ? consider washable furnishings, places to hide, safe separation from household pets, and the practical arrangement of food, water, and cleaning supplies.\n\na floor plan and a short preparation list would be invaluable.\n\na fosterer who keeps a spare blanket ready",
+    "signature": "a fosterer who keeps a spare blanket ready"
+  },
+  {
+    "id": 331,
+    "collection": "animal care & companionship",
+    "subsection": "fostering, rescue & convalescent comforts",
+    "title": "the fosterer’s travelling case",
+    "correspondent": "maker of travelling cases",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "esteemed maker,",
+    "text": "esteemed maker,\n\nwhen i collect an animal for temporary care, i invariably discover that some ordinary article has been left behind. i should like a small travelling case in which the necessary supplies have proper places, rather than rattling about among my gloves and papers.\n\nmight you design a portable case for the non-medical essentials of animal fostering ? consider secure compartments, washable surfaces, identification papers, spare cloths, and the different needs of a short journey.\n\na sketch of the open case, with its contents neatly labelled, would be particularly agreeable.\n\na fosterer with a pocket full of forgotten notes",
+    "signature": "a fosterer with a pocket full of forgotten notes"
+  },
+  {
+    "id": 332,
+    "collection": "animal care & companionship",
+    "subsection": "fostering, rescue & convalescent comforts",
+    "title": "the book of temporary residents",
+    "correspondent": "secretary of the little animal refuge",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dear correspondent,",
+    "text": "dear correspondent,\n\nour refuge has welcomed several temporary residents, and their individual habits are becoming difficult to remember without assistance. one dislikes sudden noises, another prefers a particular sleeping corner, and each has a different daily routine.\n\nwould you devise a kindly but practical record page for animals in foster care ? it should make room for their preferences, ordinary observations, supplies, important contacts, and the information that must accompany them when their care changes hands.\n\nyou may design a printable form or imagine a whole little register, taking care to keep private details appropriately protected.\n\nthe secretary of a refuge full of personalities",
+    "signature": "the secretary of a refuge full of personalities"
+  },
+  {
+    "id": 333,
+    "collection": "animal care & companionship",
+    "subsection": "fostering, rescue & convalescent comforts",
+    "title": "the quiet place to grow stronger",
+    "correspondent": "caretaker of a recovering house rabbit",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "kind correspondent,",
+    "text": "kind correspondent,\n\na house rabbit in our care has been recovering under the guidance of an experienced animal professional. our part is to provide a clean, quiet environment and observe her carefully while she regains her usual confidence.\n\nmight you plan a comfortable temporary resting space for an animal recovering at home, following the care instructions supplied by its professional caretaker ? consider accessible food and water, gentle lighting, suitable flooring, hygiene, and a simple observation record.\n\ni am not asking for remedies, only for the small domestic arrangements that make patient care easier.\n\na rabbit's attendant who has learned to tread softly",
+    "signature": "a rabbit's attendant who has learned to tread softly"
+  },
+  {
+    "id": 334,
+    "collection": "animal care & companionship",
+    "subsection": "fostering, rescue & convalescent comforts",
+    "title": "a little parcel for the new home",
+    "correspondent": "adoption-day volunteer",
+    "weather": [
+      "sunny-mild",
+      "warm-bright"
+    ],
+    "salutation": "my dear friend,",
+    "text": "my dear friend,\n\none of our foster animals is leaving for a permanent home, and i should like the change to feel as familiar and manageable as possible. a few well-chosen belongings and clear notes may be more useful than any elaborate farewell.\n\nwould you devise a modest going-home parcel for a rescued companion animal ? consider familiar washable comforts, a practical list of ordinary supplies, the animal's routine, and a friendly handover note for its new caretakers.\n\nyou might draw the parcel, design the note, or plan the whole exchange from beginning to end.\n\na volunteer who finds goodbyes rather bittersweet",
+    "signature": "a volunteer who finds goodbyes rather bittersweet"
+  },
+  {
+    "id": 335,
+    "collection": "animal care & companionship",
+    "subsection": "fostering, rescue & convalescent comforts",
+    "title": "the cupboard for unexpected arrivals",
+    "correspondent": "organizer of a neighbourhood shelter",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "dear practical correspondent,",
+    "text": "dear practical correspondent,\n\nour small neighbourhood shelter has acquired many useful donations, but they are piled in such disorder that no one can find a clean towel when it is needed. i suspect a properly arranged cupboard would do more good than another generous parcel.\n\nmight you devise a storage and inventory system for the everyday supplies of an animal foster network ? think of washable bedding, food containers, cleaning articles, transport accessories, and clear labels for what is ready to use.\n\na drawing of the cupboard or a simple inventory sheet would be most welcome.\n\nthe organizer of a very untidy kindness",
+    "signature": "the organizer of a very untidy kindness"
+  },
+  {
+    "id": 336,
+    "collection": "animal care & companionship",
+    "subsection": "nursery keeping & the youngest creatures",
+    "title": "the smallest room in the house",
+    "correspondent": "keeper of a little kitten nursery",
+    "weather": [
+      "cold-frosty",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nwe are preparing a quiet nursery for a mother cat and her young, and i should like it to be comfortable without being crowded. the mother must feel secure and be able to attend to her kittens undisturbed, while we need to keep the surroundings clean and observe them discreetly.\n\nwould you design a sheltered nursery corner for a mother animal and her offspring, taking account of species-appropriate bedding, safe boundaries, warmth, hygiene, and the mother's freedom to withdraw ?\n\na labelled drawing would be a great help. any special health needs, of course, remain for a qualified professional.\n\nthe keeper of a room full of tiny footsteps",
+    "signature": "the keeper of a room full of tiny footsteps"
+  },
+  {
+    "id": 337,
+    "collection": "animal care & companionship",
+    "subsection": "nursery keeping & the youngest creatures",
+    "title": "the lambing-season cupboard",
+    "correspondent": "farmwife tending new lambs",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "dear thoughtful friend,",
+    "text": "dear thoughtful friend,\n\nthe arrival of young animals brings a surprising amount of ordinary work, and our farm cupboard has never been quite as orderly as i should wish. i would dearly like to prepare the non-medical supplies before the season begins.\n\nmight you design a neatly arranged nursery cupboard for a small farm, with suitable clean bedding, washable cloths, record sheets, and other everyday articles ? consider which things should be close at hand and how to keep them dry and ready.\n\nyou may choose the species and present your design as a shelf diagram or an annotated inventory.\n\na farmwife who would rather be prepared than hurried",
+    "signature": "a farmwife who would rather be prepared than hurried"
+  },
+  {
+    "id": 338,
+    "collection": "animal care & companionship",
+    "subsection": "nursery keeping & the youngest creatures",
+    "title": "the little book of growing",
+    "correspondent": "volunteer recording nursery milestones",
+    "weather": [
+      "sunny-mild",
+      "rainy-overcast"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nthe youngest animals in our care seem to change between one morning and the next. i wish to keep a useful record of their development, yet i should also like to remember their first explorations and the peculiar habits that make each one unmistakable.\n\nwould you devise a growth-and-observation booklet for a litter or brood of your choosing ? include space for dates, ordinary milestones, individual markings, behaviour, and any concerns to share with the appropriate caretaker.\n\na sample page, perhaps with room for a tiny sketch, would be particularly charming.\n\na volunteer astonished by how quickly little paws grow",
+    "signature": "a volunteer astonished by how quickly little paws grow"
+  },
+  {
+    "id": 339,
+    "collection": "animal care & companionship",
+    "subsection": "nursery keeping & the youngest creatures",
+    "title": "a safe first exploration",
+    "correspondent": "keeper of the young ducklings",
+    "weather": [
+      "warm-bright",
+      "sunny-mild"
+    ],
+    "salutation": "dear friend,",
+    "text": "dear friend,\n\nour young ducklings have begun to investigate the world with tremendous enthusiasm and very little caution. i should like their first outdoor excursions to offer interesting things to discover without exposing them to hazards they cannot yet recognize.\n\nmight you design a supervised, age-appropriate exploration area for young farm animals ? consider secure boundaries, shade, suitable ground, shelter, safe water arrangements, and places where the little company may rest.\n\na sketch of the enclosure, with notes explaining your choices, would be most useful.\n\nthe keeper of ducklings who travel as one noisy procession",
+    "signature": "the keeper of ducklings who travel as one noisy procession"
+  },
+  {
+    "id": 340,
+    "collection": "animal care & companionship",
+    "subsection": "nursery keeping & the youngest creatures",
+    "title": "the nursery that changes with them",
+    "correspondent": "fosterer of a young litter",
+    "weather": [
+      "rainy-overcast",
+      "cold-frosty"
+    ],
+    "salutation": "my dear correspondent,",
+    "text": "my dear correspondent,\n\nour foster nursery was arranged for a litter that could scarcely move about, but its residents have now become inquisitive explorers. i should like the room to grow with them, rather than replacing every article as their abilities change.\n\nwould you devise a series of simple nursery arrangements for the different stages of a young domestic animal's development ? show how resting places, boundaries, supervised play, and cleaning routines might be adapted safely as the creatures become more mobile.\n\na sequence of three little drawings would be delightful. please leave feeding and medical decisions to the professionals advising their care.\n\na fosterer who can no longer count the little paws at once",
+    "signature": "a fosterer who can no longer count the little paws at once"
+  },
+  {
+    "id": 341,
+    "collection": "animal care & companionship",
+    "subsection": "nursery keeping & the youngest creatures",
+    "title": "the handover at the nursery door",
+    "correspondent": "caretaker of the orphaned-animal refuge",
+    "weather": [
+      "rainy-overcast",
+      "sunny-mild"
+    ],
+    "salutation": "kind correspondent,",
+    "text": "kind correspondent,\n\nour refuge sometimes receives very young animals whose care requires prompt professional guidance and careful coordination among volunteers. when one caretaker leaves and another arrives, even the smallest forgotten detail may cause confusion.\n\nmight you devise a clear, reassuring handover sheet for a nursery caring for vulnerable young animals under qualified supervision ? consider contact details, prescribed instructions to be copied accurately, observation notes, cleaning tasks, and the questions that must be passed to the next shift.\n\ni should like it to be easy to read in a hurried moment, yet gentle enough to belong in our little nursery.\n\nthe keeper of the refuge's most important clipboard",
+    "signature": "the keeper of the refuge's most important clipboard"
   }
 ];
