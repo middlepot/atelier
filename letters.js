@@ -4013,7 +4013,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear fellow traveller,",
-    "text": "my dear fellow traveller,\n\ni have discovered a footpath that appears on no map in my possession. it begins beside an ordinary gate and continues into country that every local person describes quite differently.\n\ni am reluctant to publish another inaccurate chart, particularly after last year's confusion involving a millpond.\n\nwould you devise a walking route through a landscape of your choosing, noting its landmarks, resting places, and anything a curious traveller ought not to overlook ? a sketch or written itinerary would be equally welcome.\n\ni shall keep a space for it in my atlas ..\n\na cartographer with muddy boots",
+    "text": "my dear fellow traveller,\n\ni have discovered a footpath that appears on no map in my possession. it begins beside an ordinary gate and continues into country that every local person describes quite differently.\n\ni am reluctant to publish another inaccurate chart, particularly after last year's confusion involving a millpond.\n\nwould you devise a walking route through a landscape of your choosing, noting its landmarks, resting places, and anything a curious traveller ought not to overlook ? a sketch or written itinerary would be equally welcome.\n\ni shall keep a space for it in my atlas ..",
     "signature": "a cartographer with muddy boots"
   },
   {
@@ -4027,7 +4027,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dear friend,",
-    "text": "dear friend,\n\nour walking club has acquired several new members, which is excellent news, except that their ideas of a pleasant excursion are not at all alike. one likes hills, another prefers level ground, and mr. pike insists that every outing must include a proper place to sit.\n\nmight you plan a gentle countryside walk that offers something for different sorts of walkers ? you may consider the route, its little diversions, and where the company might pause together.\n\nwe should be grateful for a plan that leaves nobody behind.\n\nthe secretary of a rather democratic walking club",
+    "text": "dear friend,\n\nour walking club has acquired several new members, which is excellent news, except that their ideas of a pleasant excursion are not at all alike. one likes hills, another prefers level ground, and mr. pike insists that every outing must include a proper place to sit.\n\nmight you plan a gentle countryside walk that offers something for different sorts of walkers ? you may consider the route, its little diversions, and where the company might pause together.\n\nwe should be grateful for a plan that leaves nobody behind.",
     "signature": "the secretary of a rather democratic walking club"
   },
   {
@@ -4041,7 +4041,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "dear adventurous friend,",
-    "text": "dear adventurous friend,\n\ni have been promised my first proper hill walk, and i am already making a list of everything i hope to see. my brother says a hill is only a hill, but i suspect he has never looked at one carefully enough.\n\nwould you imagine a memorable ascent and describe the changing sights along the way, from the first steps to the view at the top ? perhaps there is a peculiar landmark or a small discovery that makes the climb especially worthwhile.\n\ni mean to keep your account beside my walking boots !\n\na very impatient future mountaineer",
+    "text": "dear adventurous friend,\n\ni have been promised my first proper hill walk, and i am already making a list of everything i hope to see. my brother says a hill is only a hill, but i suspect he has never looked at one carefully enough.\n\nwould you imagine a memorable ascent and describe the changing sights along the way, from the first steps to the view at the top ? perhaps there is a peculiar landmark or a small discovery that makes the climb especially worthwhile.\n\ni mean to keep your account beside my walking boots !",
     "signature": "a very impatient future mountaineer"
   },
   {
@@ -4055,7 +4055,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nthe oldest paths in our parish are slowly disappearing beneath newer roads and neglected hedges. i have been collecting their names, though some of the stories attached to them have grown decidedly unreliable.\n\nthere is one lane, for example, which three neighbours insist was named after three entirely different people.\n\nmight you choose or invent an old walking path and prepare a little account of its history, landmarks, and the traces left by those who travelled it before us ?\n\nsuch things deserve to be remembered.\n\nthe keeper of the parish footpaths",
+    "text": "esteemed correspondent,\n\nthe oldest paths in our parish are slowly disappearing beneath newer roads and neglected hedges. i have been collecting their names, though some of the stories attached to them have grown decidedly unreliable.\n\nthere is one lane, for example, which three neighbours insist was named after three entirely different people.\n\nmight you choose or invent an old walking path and prepare a little account of its history, landmarks, and the traces left by those who travelled it before us ?\n\nsuch things deserve to be remembered.",
     "signature": "the keeper of the parish footpaths"
   },
   {
@@ -4069,7 +4069,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dearest friend,",
-    "text": "dearest friend,\n\nour little woodland company has decided to venture beyond the hedge at the edge of the meadow. this is considered a substantial expedition by certain members, one of whom has never been farther than the blackberry thicket.\n\nwe shall require a route with suitable landmarks and a destination worth the excitement. might you devise an outing for creatures of our size, with a few agreeable discoveries along the way ?\n\nplease allow time for refreshments. the youngest field mouse has already asked twice.\n\na rabbit entrusted with the expedition",
+    "text": "dearest friend,\n\nour little woodland company has decided to venture beyond the hedge at the edge of the meadow. this is considered a substantial expedition by certain members, one of whom has never been farther than the blackberry thicket.\n\nwe shall require a route with suitable landmarks and a destination worth the excitement. might you devise an outing for creatures of our size, with a few agreeable discoveries along the way ?\n\nplease allow time for refreshments. the youngest field mouse has already asked twice.",
     "signature": "a rabbit entrusted with the expedition"
   },
   {
@@ -4083,7 +4083,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\ntravellers often arrive at my inn asking where they ought to walk, and i find the question surprisingly difficult. the finest view is not always the finest outing, particularly when the sky is undecided and one's shoes are less sturdy than one's ambitions.\n\nwould you prepare two versions of a countryside excursion, one for fair weather and another for a damp or chilly day ? they need not lead to the same place, provided each offers its own pleasures.\n\ni shall keep your suggestions beside the visitors' register.\n\nan innkeeper who watches the clouds",
+    "text": "my dear correspondent,\n\ntravellers often arrive at my inn asking where they ought to walk, and i find the question surprisingly difficult. the finest view is not always the finest outing, particularly when the sky is undecided and one's shoes are less sturdy than one's ambitions.\n\nwould you prepare two versions of a countryside excursion, one for fair weather and another for a damp or chilly day ? they need not lead to the same place, provided each offers its own pleasures.\n\ni shall keep your suggestions beside the visitors' register.",
     "signature": "an innkeeper who watches the clouds"
   },
   {
@@ -4097,7 +4097,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "my dear designer,",
-    "text": "my dear designer,\n\na little clearing has been entrusted to me for the accommodation of passing campers. it is a pleasant spot, though at present everyone places their tents wherever they please, and the washing line has somehow become part of the footpath.\n\nmight you devise a thoughtful arrangement for a small campsite, considering shelters, shared comforts, and the ordinary business of living outdoors ? you may sketch the clearing or describe it in words.\n\ni should be particularly grateful for a place where muddy boots may retire.\n\nthe keeper of the woodland clearing",
+    "text": "my dear designer,\n\na little clearing has been entrusted to me for the accommodation of passing campers. it is a pleasant spot, though at present everyone places their tents wherever they please, and the washing line has somehow become part of the footpath.\n\nmight you devise a thoughtful arrangement for a small campsite, considering shelters, shared comforts, and the ordinary business of living outdoors ? you may sketch the clearing or describe it in words.\n\ni should be particularly grateful for a place where muddy boots may retire.",
     "signature": "the keeper of the woodland clearing"
   },
   {
@@ -4111,7 +4111,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "dear fellow cook,",
-    "text": "dear fellow cook,\n\nour party is spending an evening beneath the trees, and i have been appointed to provide supper with very little equipment. my companions are enthusiastic but offer no useful advice beyond requesting something warm and plentiful.\n\nwould you propose a modest camp meal and a practical way to prepare and serve it outdoors ? you may choose the season and the company, and include any little comforts that make supper especially agreeable.\n\ni trust you will not suggest a banquet requiring twelve saucepans.\n\na cook with one battered kettle",
+    "text": "dear fellow cook,\n\nour party is spending an evening beneath the trees, and i have been appointed to provide supper with very little equipment. my companions are enthusiastic but offer no useful advice beyond requesting something warm and plentiful.\n\nwould you propose a modest camp meal and a practical way to prepare and serve it outdoors ? you may choose the season and the company, and include any little comforts that make supper especially agreeable.\n\ni trust you will not suggest a banquet requiring twelve saucepans.",
     "signature": "a cook with one battered kettle"
   },
   {
@@ -4125,7 +4125,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dearest friend,",
-    "text": "dearest friend,\n\ni am to spend my first night in a tent, and my satchel is already full, though i have packed almost nothing useful. aunt says i cannot bring six books and a porcelain teacup. i think she is being rather severe about the books.\n\nwould you help me devise a sensible little camping kit, with room for one or two comforts that make an unfamiliar place feel welcoming ? a drawing or a carefully chosen list would do beautifully.\n\ni promise to reconsider the teacup.\n\na camper making difficult decisions",
+    "text": "dearest friend,\n\ni am to spend my first night in a tent, and my satchel is already full, though i have packed almost nothing useful. aunt says i cannot bring six books and a porcelain teacup. i think she is being rather severe about the books.\n\nwould you help me devise a sensible little camping kit, with room for one or two comforts that make an unfamiliar place feel welcoming ? a drawing or a carefully chosen list would do beautifully.\n\ni promise to reconsider the teacup.",
     "signature": "a camper making difficult decisions"
   },
   {
@@ -4139,7 +4139,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\ni have spent several days recording observations from a temporary field camp, and have discovered that paper possesses an unfortunate dislike of damp weather. my notebooks are now more wrinkled than my oldest maps.\n\nmight you design a small, portable arrangement for writing, storing specimens, and keeping essential articles protected while camping ? it need not be elaborate, only serviceable and suited to a modest expedition.\n\ni should prefer not to lose another afternoon's observations to a passing shower.\n\na naturalist with drying papers",
+    "text": "esteemed correspondent,\n\ni have spent several days recording observations from a temporary field camp, and have discovered that paper possesses an unfortunate dislike of damp weather. my notebooks are now more wrinkled than my oldest maps.\n\nmight you design a small, portable arrangement for writing, storing specimens, and keeping essential articles protected while camping ? it need not be elaborate, only serviceable and suited to a modest expedition.\n\ni should prefer not to lose another afternoon's observations to a passing shower.",
     "signature": "a naturalist with drying papers"
   },
   {
@@ -4153,7 +4153,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\nthe young dormice have asked to sleep outdoors for the midsummer gathering. they assure me they are quite fearless, although last night a falling leaf caused a considerable commotion.\n\nwe shall need a snug little camp where everyone may watch the evening sky and still feel secure when darkness arrives.\n\nwould you imagine such a place, including its sleeping arrangements, gentle amusements, and any comforts suitable for very small campers ?\n\ni suspect a bedtime story may be as necessary as the blankets.\n\na dormouse responsible for everyone",
+    "text": "my dear friend,\n\nthe young dormice have asked to sleep outdoors for the midsummer gathering. they assure me they are quite fearless, although last night a falling leaf caused a considerable commotion.\n\nwe shall need a snug little camp where everyone may watch the evening sky and still feel secure when darkness arrives.\n\nwould you imagine such a place, including its sleeping arrangements, gentle amusements, and any comforts suitable for very small campers ?\n\ni suspect a bedtime story may be as necessary as the blankets.",
     "signature": "a dormouse responsible for everyone"
   },
   {
@@ -4167,7 +4167,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear ingenious friend,",
-    "text": "dear ingenious friend,\n\ni have spent years making serviceable canvas tents, but lately my customers have begun requesting shelters with rather more personality. one would like a reading nook ; another wishes to sit upright without brushing the roof with her bonnet.\n\nmight you design a small camping shelter that is practical to carry and pitch, yet possesses some charming or unusual feature ? i should welcome a sketch of its shape and an explanation of how it is arranged.\n\nthere is no need to invent a palace. canvas has its limits.\n\na tentmaker acquainted with those limits",
+    "text": "dear ingenious friend,\n\ni have spent years making serviceable canvas tents, but lately my customers have begun requesting shelters with rather more personality. one would like a reading nook ; another wishes to sit upright without brushing the roof with her bonnet.\n\nmight you design a small camping shelter that is practical to carry and pitch, yet possesses some charming or unusual feature ? i should welcome a sketch of its shape and an explanation of how it is arranged.\n\nthere is no need to invent a palace. canvas has its limits.",
     "signature": "a tentmaker acquainted with those limits"
   },
   {
@@ -4181,7 +4181,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\ni have been invited to the seaside and could reach it by the direct road before luncheon. unfortunately, the direct road appears to offer nothing worth remembering, and i should rather arrive late with a good story.\n\nwould you devise a leisurely motoring itinerary to a destination of your choosing, with curious stopping places, pleasant views, and perhaps somewhere to take refreshments ?\n\ni have no objection to a detour, provided there is a reason for it.\n\na motorist who dislikes shortcuts",
+    "text": "my dear correspondent,\n\ni have been invited to the seaside and could reach it by the direct road before luncheon. unfortunately, the direct road appears to offer nothing worth remembering, and i should rather arrive late with a good story.\n\nwould you devise a leisurely motoring itinerary to a destination of your choosing, with curious stopping places, pleasant views, and perhaps somewhere to take refreshments ?\n\ni have no objection to a detour, provided there is a reason for it.",
     "signature": "a motorist who dislikes shortcuts"
   },
   {
@@ -4195,7 +4195,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear friend,",
-    "text": "dear friend,\n\nmy tea-room stands beside a quiet country road, and i should like passing travellers to have a reason to stop beyond the simple necessity of tea. the signboard promises 'a pleasant pause', but i fear that is rather vague.\n\nmight you imagine a roadside stopping place that travellers would remember fondly ? consider its surroundings, small provisions, and some distinctive feature that gives the place its character.\n\nif you include a place for damp coats, i shall consider the design especially thoughtful.\n\na tea-room keeper beside the road",
+    "text": "dear friend,\n\nmy tea-room stands beside a quiet country road, and i should like passing travellers to have a reason to stop beyond the simple necessity of tea. the signboard promises 'a pleasant pause', but i fear that is rather vague.\n\nmight you imagine a roadside stopping place that travellers would remember fondly ? consider its surroundings, small provisions, and some distinctive feature that gives the place its character.\n\nif you include a place for damp coats, i shall consider the design especially thoughtful.",
     "signature": "a tea-room keeper beside the road"
   },
   {
@@ -4209,7 +4209,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dearest correspondent,",
-    "text": "dearest correspondent,\n\nmy sister and i have been given three days for a little journey, and have spent most of the morning disagreeing about where to go. she wants picturesque villages ; i want open countryside ; we both insist upon a proper bakery.\n\nwould you plan a short road trip that might satisfy two travellers with different tastes ? you may choose the region, the stopping places, and the small pleasures of each day.\n\nwe are perfectly willing to take turns choosing the music.\n\none of two hopeful travellers",
+    "text": "dearest correspondent,\n\nmy sister and i have been given three days for a little journey, and have spent most of the morning disagreeing about where to go. she wants picturesque villages ; i want open countryside ; we both insist upon a proper bakery.\n\nwould you plan a short road trip that might satisfy two travellers with different tastes ? you may choose the region, the stopping places, and the small pleasures of each day.\n\nwe are perfectly willing to take turns choosing the music.",
     "signature": "one of two hopeful travellers"
   },
   {
@@ -4223,7 +4223,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nduring my travels i have collected drawings of curious signposts, some pointing toward villages, others toward places that seem to exist only in local conversation. one sign, which simply reads 'elsewhere', has caused particular difficulty.\n\nmight you invent a road journey guided by a series of unusual signs or landmarks, and tell me where the traveller eventually arrives ? the route may be entirely imaginary, provided its discoveries possess a little internal logic.\n\ni shall add your account to my cabinet of travelling curiosities.\n\na collector of directions",
+    "text": "esteemed correspondent,\n\nduring my travels i have collected drawings of curious signposts, some pointing toward villages, others toward places that seem to exist only in local conversation. one sign, which simply reads 'elsewhere', has caused particular difficulty.\n\nmight you invent a road journey guided by a series of unusual signs or landmarks, and tell me where the traveller eventually arrives ? the route may be entirely imaginary, provided its discoveries possess a little internal logic.\n\ni shall add your account to my cabinet of travelling curiosities.",
     "signature": "a collector of directions"
   },
   {
@@ -4237,7 +4237,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\nsince retiring from the post office, i have missed the pleasure of knowing where everyone is going. i have therefore offered to deliver a few parcels to friends scattered across the neighbouring villages.\n\nit occurs to me that the journey itself might be made into a pleasant excursion, rather than a series of hurried errands.\n\nwould you arrange a little route with several deliveries, imagining the places visited and the small encounters along the way ?\n\ni assure you i have no intention of opening anyone's parcels.\n\na postmistress who still enjoys a round",
+    "text": "my dear friend,\n\nsince retiring from the post office, i have missed the pleasure of knowing where everyone is going. i have therefore offered to deliver a few parcels to friends scattered across the neighbouring villages.\n\nit occurs to me that the journey itself might be made into a pleasant excursion, rather than a series of hurried errands.\n\nwould you arrange a little route with several deliveries, imagining the places visited and the small encounters along the way ?\n\ni assure you i have no intention of opening anyone's parcels.",
     "signature": "a postmistress who still enjoys a round"
   },
   {
@@ -4251,7 +4251,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "dear inventive correspondent,",
-    "text": "dear inventive correspondent,\n\na motorcar has been left in my care with a luggage rack full of unusual belongings and a destination written only as 'the place where the hills turn blue'. its owner is due tomorrow, and i have no wish to appear entirely ignorant.\n\nmight you imagine the journey this vehicle is preparing to undertake ? i should welcome an itinerary, a description of its destination, or an account of the objects a traveller might sensibly take along.\n\nas for the motorcar, it is in excellent condition.\n\na mechanic with unanswered questions",
+    "text": "dear inventive correspondent,\n\na motorcar has been left in my care with a luggage rack full of unusual belongings and a destination written only as 'the place where the hills turn blue'. its owner is due tomorrow, and i have no wish to appear entirely ignorant.\n\nmight you imagine the journey this vehicle is preparing to undertake ? i should welcome an itinerary, a description of its destination, or an account of the objects a traveller might sensibly take along.\n\nas for the motorcar, it is in excellent condition.",
     "signature": "a mechanic with unanswered questions"
   },
   {
@@ -4265,7 +4265,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear designer,",
-    "text": "my dear designer,\n\ni have been asked to make a travelling case for someone who is forever setting out on small excursions and returning with pockets full of peculiar finds. ordinary compartments are proving insufficient, particularly for things that are fragile, muddy, or impossible to identify.\n\nwould you devise a compact case or satchel suited to a traveller's particular interests ? you may choose its contents, materials, and clever arrangements, keeping in mind that it must be carried rather than wheeled.\n\ni look forward to a design with fewer surprises at the bottom.\n\na maker of practical luggage",
+    "text": "my dear designer,\n\ni have been asked to make a travelling case for someone who is forever setting out on small excursions and returning with pockets full of peculiar finds. ordinary compartments are proving insufficient, particularly for things that are fragile, muddy, or impossible to identify.\n\nwould you devise a compact case or satchel suited to a traveller's particular interests ? you may choose its contents, materials, and clever arrangements, keeping in mind that it must be carried rather than wheeled.\n\ni look forward to a design with fewer surprises at the bottom.",
     "signature": "a maker of practical luggage"
   },
   {
@@ -4279,7 +4279,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dearest friend,",
-    "text": "dearest friend,\n\ni have bought a notebook for my travels, but its first page remains quite blank. whenever i try to write, i feel obliged to describe everything, from the weather to the precise hour of breakfast, until there is no room for the things i actually remember.\n\nmight you devise a more personal way of keeping a journey's record ? perhaps through sketches, little collections, observations, or an arrangement of pages all your own.\n\ni should be grateful for permission to leave some things unwritten.\n\na diarist with a new notebook",
+    "text": "dearest friend,\n\ni have bought a notebook for my travels, but its first page remains quite blank. whenever i try to write, i feel obliged to describe everything, from the weather to the precise hour of breakfast, until there is no room for the things i actually remember.\n\nmight you devise a more personal way of keeping a journey's record ? perhaps through sketches, little collections, observations, or an arrangement of pages all your own.\n\ni should be grateful for permission to leave some things unwritten.",
     "signature": "a diarist with a new notebook"
   },
   {
@@ -4293,7 +4293,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nmy photographs of recent journeys are quite respectable, yet they fail to explain why certain small moments have stayed with me. i remember a crooked gate more clearly than the famous monument beside it.\n\nwould you propose a series of little travel pictures, real or imagined, that tells the story of an outing through its overlooked particulars ? you may describe the compositions or make the images yourself.\n\ni suspect a journey is often best remembered by what was never on the itinerary.\n\na photographer of modest discoveries",
+    "text": "my dear correspondent,\n\nmy photographs of recent journeys are quite respectable, yet they fail to explain why certain small moments have stayed with me. i remember a crooked gate more clearly than the famous monument beside it.\n\nwould you propose a series of little travel pictures, real or imagined, that tells the story of an outing through its overlooked particulars ? you may describe the compositions or make the images yourself.\n\ni suspect a journey is often best remembered by what was never on the itinerary.",
     "signature": "a photographer of modest discoveries"
   },
   {
@@ -4307,7 +4307,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear child,",
-    "text": "my dear child,\n\nmy nieces are setting out on a long drive, and i have undertaken to prepare a hamper. they insist that everything may be purchased along the way, which is the sort of confidence one possesses before discovering that the next village is many miles distant.\n\nwould you suggest a thoughtful travelling hamper for a journey of your choosing, including provisions, practical necessities, and perhaps one small surprise ?\n\ni shall be satisfied if nobody must eat cake with a pocketknife.\n\nan aunt who believes in being prepared",
+    "text": "my dear child,\n\nmy nieces are setting out on a long drive, and i have undertaken to prepare a hamper. they insist that everything may be purchased along the way, which is the sort of confidence one possesses before discovering that the next village is many miles distant.\n\nwould you suggest a thoughtful travelling hamper for a journey of your choosing, including provisions, practical necessities, and perhaps one small surprise ?\n\ni shall be satisfied if nobody must eat cake with a pocketknife.",
     "signature": "an aunt who believes in being prepared"
   },
   {
@@ -4321,7 +4321,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nour museum possesses splendid collections of maps and instruments, but i find myself increasingly interested in the humble objects people bring home from journeys. a pressed leaf, a ticket, or a scrap of ribbon may tell a story that no official record preserves.\n\nmight you invent or describe a traveller's keepsake, and prepare a small museum label explaining where it came from and why it mattered to its owner ?\n\ni should be pleased to exhibit something that would otherwise fit in a pocket.\n\nthe curator of small remembrances",
+    "text": "esteemed correspondent,\n\nour museum possesses splendid collections of maps and instruments, but i find myself increasingly interested in the humble objects people bring home from journeys. a pressed leaf, a ticket, or a scrap of ribbon may tell a story that no official record preserves.\n\nmight you invent or describe a traveller's keepsake, and prepare a small museum label explaining where it came from and why it mattered to its owner ?\n\ni should be pleased to exhibit something that would otherwise fit in a pocket.",
     "signature": "the curator of small remembrances"
   },
   {
@@ -4335,7 +4335,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dearest friend,",
-    "text": "dearest friend,\n\ni have been asked to send directions to a friend who has never visited our part of the countryside. unfortunately, our roads are not marked on human maps, and the usual instructions - turn left after the sleepy fox - have proved unreliable.\n\nwould you devise a little illustrated map or set of travelling directions to an imaginary destination ? include whatever landmarks, cautions, and delightful discoveries a visitor might need.\n\ni shall fold it very carefully before sending it on its way.\n\na fairy who has lost the path only twice ♡",
+    "text": "dearest friend,\n\ni have been asked to send directions to a friend who has never visited our part of the countryside. unfortunately, our roads are not marked on human maps, and the usual instructions - turn left after the sleepy fox - have proved unreliable.\n\nwould you devise a little illustrated map or set of travelling directions to an imaginary destination ? include whatever landmarks, cautions, and delightful discoveries a visitor might need.\n\ni shall fold it very carefully before sending it on its way.",
     "signature": "a fairy who has lost the path only twice ♡"
   },
   {
@@ -4349,7 +4349,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\ni am preparing a short skating programme for one of my pupils, who possesses a lovely sense of musical expression but is rather shy when asked to perform before an audience.\n\ni believe a little story might help her find confidence in her movements, particularly if the choreography allows her to imagine herself as someone quite different.\n\nmight you devise a short figure skating programme inspired by a story of your choosing, considering its musical accompaniment, principal movements, and the manner in which the narrative unfolds upon the ice ?\n\na few sketches of the choreography would be most welcome.\n\na skating instructor with a fondness for little stories",
+    "text": "my dear correspondent,\n\ni am preparing a short skating programme for one of my pupils, who possesses a lovely sense of musical expression but is rather shy when asked to perform before an audience.\n\ni believe a little story might help her find confidence in her movements, particularly if the choreography allows her to imagine herself as someone quite different.\n\nmight you devise a short figure skating programme inspired by a story of your choosing, considering its musical accompaniment, principal movements, and the manner in which the narrative unfolds upon the ice ?\n\na few sketches of the choreography would be most welcome.",
     "signature": "a skating instructor with a fondness for little stories"
   },
   {
@@ -4363,7 +4363,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dearest friend,",
-    "text": "dearest friend,\n\ni have recently discovered a piece of music which i should dearly love to skate to, though i have not yet decided what sort of movements would suit it.\n\nthere are passages which seem to call for long, sweeping glides, while others suggest quicker steps and little changes of direction.\n\nmy instructor says i ought to listen for the character of the music rather than merely count its measures.\n\nmight you choose a piece of music and imagine a skating sequence inspired by its rhythm, mood, and changing phrases ?\n\ni should be delighted to discover what you hear in it !\n\na skater with a rather full music notebook",
+    "text": "dearest friend,\n\ni have recently discovered a piece of music which i should dearly love to skate to, though i have not yet decided what sort of movements would suit it.\n\nthere are passages which seem to call for long, sweeping glides, while others suggest quicker steps and little changes of direction.\n\nmy instructor says i ought to listen for the character of the music rather than merely count its measures.\n\nmight you choose a piece of music and imagine a skating sequence inspired by its rhythm, mood, and changing phrases ?\n\ni should be delighted to discover what you hear in it !",
     "signature": "a skater with a rather full music notebook"
   },
   {
@@ -4377,7 +4377,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nour winter theatre is preparing an exhibition of figure skating, and i have been entrusted with designing the costumes for its performers.\n\ni should like the garments to possess something of the elegance of theatrical dress, while remaining comfortable and sufficiently practical for movement upon the ice.\n\nthe director has allowed me considerable freedom concerning the theme, which is both a pleasure and a difficulty.\n\nmight you design a figure skating costume for a character or musical programme of your imagining, considering its silhouette, materials, colours, and decorative details ?\n\na drawing accompanied by a few notes would be particularly useful.\n\na costumier surrounded by ribbons and sketches",
+    "text": "esteemed correspondent,\n\nour winter theatre is preparing an exhibition of figure skating, and i have been entrusted with designing the costumes for its performers.\n\ni should like the garments to possess something of the elegance of theatrical dress, while remaining comfortable and sufficiently practical for movement upon the ice.\n\nthe director has allowed me considerable freedom concerning the theme, which is both a pleasure and a difficulty.\n\nmight you design a figure skating costume for a character or musical programme of your imagining, considering its silhouette, materials, colours, and decorative details ?\n\na drawing accompanied by a few notes would be particularly useful.",
     "signature": "a costumier surrounded by ribbons and sketches"
   },
   {
@@ -4390,7 +4390,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\nthe village pond has frozen beautifully this winter, and several neighbours have suggested arranging a little skating gathering before the season comes to an end.\n\nsome of our company are accomplished skaters, while others are happiest making gentle circles near the bank. i should like the occasion to offer something agreeable for everyone.\n\nmight you devise a small outdoor skating celebration, considering its activities, arrangements, and perhaps a simple group performance for those who wish to participate ?\n\ni should be especially grateful for a few thoughtful provisions for our spectators, who are inclined to grow cold rather quickly.\n\nthe keeper of a pond awaiting its winter visitors",
+    "text": "my dear friend,\n\nthe village pond has frozen beautifully this winter, and several neighbours have suggested arranging a little skating gathering before the season comes to an end.\n\nsome of our company are accomplished skaters, while others are happiest making gentle circles near the bank. i should like the occasion to offer something agreeable for everyone.\n\nmight you devise a small outdoor skating celebration, considering its activities, arrangements, and perhaps a simple group performance for those who wish to participate ?\n\ni should be especially grateful for a few thoughtful provisions for our spectators, who are inclined to grow cold rather quickly.",
     "signature": "the keeper of a pond awaiting its winter visitors"
   },
   {
@@ -4404,7 +4404,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\ni have spent a considerable portion of my life teaching the old art of figure skating, and have lately observed that many young skaters are unfamiliar with the elegant patterns from which our pastime takes its name.\n\nin former days, we devoted entire afternoons to tracing circles, loops, and intricate turns upon the ice, taking as much pride in the precision of our figures as in the grace of our movements.\n\ni should be delighted if you would devise a little collection of skating figures, inspired by the traditional practice, arranging them into a graceful sequence of your own invention.\n\nyou might illustrate their paths as they would appear upon the ice, accompanied by a few notes concerning the movements required to trace them.\n\nan old skating master with a fondness for forgotten traditions ♡",
+    "text": "my dear correspondent,\n\ni have spent a considerable portion of my life teaching the old art of figure skating, and have lately observed that many young skaters are unfamiliar with the elegant patterns from which our pastime takes its name.\n\nin former days, we devoted entire afternoons to tracing circles, loops, and intricate turns upon the ice, taking as much pride in the precision of our figures as in the grace of our movements.\n\ni should be delighted if you would devise a little collection of skating figures, inspired by the traditional practice, arranging them into a graceful sequence of your own invention.\n\nyou might illustrate their paths as they would appear upon the ice, accompanied by a few notes concerning the movements required to trace them.",
     "signature": "an old skating master with a fondness for forgotten traditions ♡"
   },
   {
@@ -4418,7 +4418,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nour old cat has developed the habit of sleeping in the most inconvenient places, although i suspect the fault lies with us for never having offered her a resting place quite to her liking. she prefers warmth, a little privacy, and a view of the household without being obliged to participate in it.\n\nwould you design a comfortable resting corner for an animal companion of your choosing ? consider its particular habits, suitable bedding, the position of the furniture, and how everything might be kept clean.\n\ni should be grateful for a little sketch, especially if it includes the creature's preferred vantage point.\n\na housekeeper whose armchair has been claimed",
+    "text": "my dear correspondent,\n\nour old cat has developed the habit of sleeping in the most inconvenient places, although i suspect the fault lies with us for never having offered her a resting place quite to her liking. she prefers warmth, a little privacy, and a view of the household without being obliged to participate in it.\n\nwould you design a comfortable resting corner for an animal companion of your choosing ? consider its particular habits, suitable bedding, the position of the furniture, and how everything might be kept clean.\n\ni should be grateful for a little sketch, especially if it includes the creature's preferred vantage point.",
     "signature": "a housekeeper whose armchair has been claimed"
   },
   {
@@ -4432,7 +4432,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "dear inventive friend,",
-    "text": "dear inventive friend,\n\nmy terrier possesses an entire basket of toys, yet his favourites remain a knotted cloth and a ball that has seen better days. i have begun to wonder whether a good plaything ought to suit the animal's character rather than the owner's taste.\n\nmight you devise a small assortment of safe, durable toys or amusements for a companion animal, describing how each would be used and what natural behaviour it encourages ? you may draw them, make a prototype, or simply prepare designs for a future afternoon of handiwork.\n\nplease remember that curious mouths and paws require rather careful construction.\n\na toy-maker frequently outwitted by a terrier",
+    "text": "dear inventive friend,\n\nmy terrier possesses an entire basket of toys, yet his favourites remain a knotted cloth and a ball that has seen better days. i have begun to wonder whether a good plaything ought to suit the animal's character rather than the owner's taste.\n\nmight you devise a small assortment of safe, durable toys or amusements for a companion animal, describing how each would be used and what natural behaviour it encourages ? you may draw them, make a prototype, or simply prepare designs for a future afternoon of handiwork.\n\nplease remember that curious mouths and paws require rather careful construction.",
     "signature": "a toy-maker frequently outwitted by a terrier"
   },
   {
@@ -4446,7 +4446,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear designer,",
-    "text": "my dear designer,\n\na little dog is coming to stay with us for several weeks, and i should like to make the enclosed garden a pleasant place for her to explore. she enjoys following scents and watching the world, though she must not be able to wander beyond the gate.\n\nwould you plan a modest outdoor enrichment space for a domestic animal of your choosing ? think of secure boundaries, shade, water, interesting textures, quiet places to rest, and activities appropriate to the creature.\n\na labelled plan would help me explain the arrangements to the rest of the household, who are already proposing a fountain.\n\nthe keeper of a very enthusiastic garden committee",
+    "text": "my dear designer,\n\na little dog is coming to stay with us for several weeks, and i should like to make the enclosed garden a pleasant place for her to explore. she enjoys following scents and watching the world, though she must not be able to wander beyond the gate.\n\nwould you plan a modest outdoor enrichment space for a domestic animal of your choosing ? think of secure boundaries, shade, water, interesting textures, quiet places to rest, and activities appropriate to the creature.\n\na labelled plan would help me explain the arrangements to the rest of the household, who are already proposing a fountain.",
     "signature": "the keeper of a very enthusiastic garden committee"
   },
   {
@@ -4460,7 +4460,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "kind correspondent,",
-    "text": "kind correspondent,\n\nmy elderly spaniel still likes to follow me from room to room, but polished floors and high steps have become troublesome for him. he is quite determined to remain involved in household affairs, and i should hate to confine him unnecessarily.\n\nmight you examine an imaginary home and propose a few considerate alterations for an ageing animal companion ? perhaps you could draw a room plan, design a simple aid, or prepare a list of changes that preserve both comfort and independence.\n\ni would especially value solutions that are modest, practical, and easy to maintain.\n\na devoted friend to a rather dignified old dog",
+    "text": "kind correspondent,\n\nmy elderly spaniel still likes to follow me from room to room, but polished floors and high steps have become troublesome for him. he is quite determined to remain involved in household affairs, and i should hate to confine him unnecessarily.\n\nmight you examine an imaginary home and propose a few considerate alterations for an ageing animal companion ? perhaps you could draw a room plan, design a simple aid, or prepare a list of changes that preserve both comfort and independence.\n\ni would especially value solutions that are modest, practical, and easy to maintain.",
     "signature": "a devoted friend to a rather dignified old dog"
   },
   {
@@ -4474,7 +4474,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dearest correspondent,",
-    "text": "dearest correspondent,\n\nbetween meals, fresh water, brushing, walks, play, and the ordinary cleaning of an animal's belongings, there are more small duties in our household than anyone remembers at once. i should like a system that helps us care consistently without turning affection into an endless timetable.\n\nwould you devise a gentle daily or weekly care ledger for one or several companion animals ? include useful spaces for observations and recurring tasks, and consider how another caretaker might understand it at a glance.\n\nyou may design a page, make a paper booklet, or describe your ideal arrangement.\n\na secretary who has misplaced the grooming brush again",
+    "text": "dearest correspondent,\n\nbetween meals, fresh water, brushing, walks, play, and the ordinary cleaning of an animal's belongings, there are more small duties in our household than anyone remembers at once. i should like a system that helps us care consistently without turning affection into an endless timetable.\n\nwould you devise a gentle daily or weekly care ledger for one or several companion animals ? include useful spaces for observations and recurring tasks, and consider how another caretaker might understand it at a glance.\n\nyou may design a page, make a paper booklet, or describe your ideal arrangement.",
     "signature": "a secretary who has misplaced the grooming brush again"
   },
   {
@@ -4488,7 +4488,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\nwe shall soon welcome a rescued cat into our home. i am told that she is cautious with unfamiliar people, and i should like her first days to be peaceful rather than crowded with well-meant attention.\n\nmight you prepare a thoughtful settling-in plan for a newly adopted companion animal ? consider a safe retreat, familiar routines, suitable supplies, and ways to let the creature explore at its own pace. you could include a sketch of the first room and a little note for visitors.\n\ni hope our preparations will say, without words, that she is welcome here.\n\na future companion trying not to fuss too much",
+    "text": "my dear friend,\n\nwe shall soon welcome a rescued cat into our home. i am told that she is cautious with unfamiliar people, and i should like her first days to be peaceful rather than crowded with well-meant attention.\n\nmight you prepare a thoughtful settling-in plan for a newly adopted companion animal ? consider a safe retreat, familiar routines, suitable supplies, and ways to let the creature explore at its own pace. you could include a sketch of the first room and a little note for visitors.\n\ni hope our preparations will say, without words, that she is welcome here.",
     "signature": "a future companion trying not to fuss too much"
   },
   {
@@ -4502,7 +4502,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nour hens have called an unofficial meeting, judging by the noise at breakfast, and i fear their complaints may be justified. the nesting places are awkward to clean, the perches could be better arranged, and rain sometimes finds its way into the run.\n\nwould you draw up a modest improvement scheme for a little henhouse and its enclosed yard ? consider dry shelter, fresh air without draughts, secure boundaries, sensible cleaning access, and the ordinary occupations of hens.\n\na sketch with notes would be most useful. the committee has declined to contribute anything but feathers.\n\nthe keeper of six opinionated hens",
+    "text": "esteemed correspondent,\n\nour hens have called an unofficial meeting, judging by the noise at breakfast, and i fear their complaints may be justified. the nesting places are awkward to clean, the perches could be better arranged, and rain sometimes finds its way into the run.\n\nwould you draw up a modest improvement scheme for a little henhouse and its enclosed yard ? consider dry shelter, fresh air without draughts, secure boundaries, sensible cleaning access, and the ordinary occupations of hens.\n\na sketch with notes would be most useful. the committee has declined to contribute anything but feathers.",
     "signature": "the keeper of six opinionated hens"
   },
   {
@@ -4516,7 +4516,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dear correspondent,",
-    "text": "dear correspondent,\n\nour two goats are lively creatures with an unfortunate talent for investigating whatever was not intended for them. i wish to arrange their outdoor enclosure so that they have shelter, safe things to climb, and enough interest to discourage experiments upon the vegetable patch.\n\nmight you devise an enrichment plan for a small group of farm animals, taking account of their natural habits, sturdy materials, and the practical work of keeping the space clean and secure ?\n\ni should be pleased with either a labelled drawing or a written proposal. please do not include the cabbages.\n\na smallholder negotiating with two goats",
+    "text": "dear correspondent,\n\nour two goats are lively creatures with an unfortunate talent for investigating whatever was not intended for them. i wish to arrange their outdoor enclosure so that they have shelter, safe things to climb, and enough interest to discourage experiments upon the vegetable patch.\n\nmight you devise an enrichment plan for a small group of farm animals, taking account of their natural habits, sturdy materials, and the practical work of keeping the space clean and secure ?\n\ni should be pleased with either a labelled drawing or a written proposal. please do not include the cabbages.",
     "signature": "a smallholder negotiating with two goats"
   },
   {
@@ -4530,7 +4530,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "my dear designer,",
-    "text": "my dear designer,\n\nmy ducks regard wet weather as an invitation to celebrate, but their yard becomes a disagreeable muddy affair long after the festivities are over. i would like them to enjoy water and outdoor life without leaving the whole place difficult to tend.\n\nwould you plan a manageable duck enclosure, with attention to clean drinking water, safe access to bathing water, drainage, sheltered resting places, and protection from wandering visitors ?\n\na simple diagram showing where water is supplied and how the yard is cleaned would be particularly helpful.\n\nthe keeper of ducks who have never objected to a puddle",
+    "text": "my dear designer,\n\nmy ducks regard wet weather as an invitation to celebrate, but their yard becomes a disagreeable muddy affair long after the festivities are over. i would like them to enjoy water and outdoor life without leaving the whole place difficult to tend.\n\nwould you plan a manageable duck enclosure, with attention to clean drinking water, safe access to bathing water, drainage, sheltered resting places, and protection from wandering visitors ?\n\na simple diagram showing where water is supplied and how the yard is cleaned would be particularly helpful.",
     "signature": "the keeper of ducks who have never objected to a puddle"
   },
   {
@@ -4544,7 +4544,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "good friend,",
-    "text": "good friend,\n\nthe colder months are approaching, and our little barn must be put in order before the first long spell of rain. the animals require dry resting places, reliable water, and a routine that remains manageable when the weather is unpleasant.\n\nmight you prepare a winter-readiness plan for a small farmyard of your imagining ? choose the animals, then consider bedding storage, ventilation, shelter, safe footing, feeding arrangements, and the daily inspections that ought not to be forgotten.\n\nyou may present your ideas as a checklist, an annotated floor plan, or a page from a farmkeeper's notebook.\n\na dairyman's apprentice with cold fingers",
+    "text": "good friend,\n\nthe colder months are approaching, and our little barn must be put in order before the first long spell of rain. the animals require dry resting places, reliable water, and a routine that remains manageable when the weather is unpleasant.\n\nmight you prepare a winter-readiness plan for a small farmyard of your imagining ? choose the animals, then consider bedding storage, ventilation, shelter, safe footing, feeding arrangements, and the daily inspections that ought not to be forgotten.\n\nyou may present your ideas as a checklist, an annotated floor plan, or a page from a farmkeeper's notebook.",
     "signature": "a dairyman's apprentice with cold fingers"
   },
   {
@@ -4558,7 +4558,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "dear orderly correspondent,",
-    "text": "dear orderly correspondent,\n\nour farmyard residents have become rather numerous, and i have been asked to establish a record book that is useful without being burdensome. it ought to tell us who lives where, what each animal requires, and which ordinary duties have been completed.\n\nwould you design a farmyard register for a smallholding ? include pages or columns for individual animals, feeding and cleaning routines, supplies, and observations worth sharing with another caretaker.\n\ni should love a layout that could be copied by hand and kept in the barn, provided the goats cannot reach it.\n\nthe keeper of a ledger with muddy corners",
+    "text": "dear orderly correspondent,\n\nour farmyard residents have become rather numerous, and i have been asked to establish a record book that is useful without being burdensome. it ought to tell us who lives where, what each animal requires, and which ordinary duties have been completed.\n\nwould you design a farmyard register for a smallholding ? include pages or columns for individual animals, feeding and cleaning routines, supplies, and observations worth sharing with another caretaker.\n\ni should love a layout that could be copied by hand and kept in the barn, provided the goats cannot reach it.",
     "signature": "the keeper of a ledger with muddy corners"
   },
   {
@@ -4572,7 +4572,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nthe orchard paddock is pleasant in spring, but its sunny stretches offer too little shelter during the warmest afternoons. i should like to improve it before our small flock spends another summer there.\n\nmight you devise a practical arrangement of shade, water, resting places, and safe boundaries for grazing animals of your choosing ? consider the direction of the sun, the animals' ordinary behaviour, and how a caretaker might reach each part of the space for inspection.\n\na little seasonal plan, showing what changes through the year, would be most welcome.\n\nthe caretaker of a paddock in need of a tree",
+    "text": "my dear correspondent,\n\nthe orchard paddock is pleasant in spring, but its sunny stretches offer too little shelter during the warmest afternoons. i should like to improve it before our small flock spends another summer there.\n\nmight you devise a practical arrangement of shade, water, resting places, and safe boundaries for grazing animals of your choosing ? consider the direction of the sun, the animals' ordinary behaviour, and how a caretaker might reach each part of the space for inspection.\n\na little seasonal plan, showing what changes through the year, would be most welcome.",
     "signature": "the caretaker of a paddock in need of a tree"
   },
   {
@@ -4586,7 +4586,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\na small animal in need of temporary lodging is expected tomorrow, and i must prepare a room that offers safety and calm rather than a bewildering abundance of comforts. every newcomer arrives with a different history, and some need a great deal of time before they feel at ease.\n\nwould you design a quiet foster space for a domestic animal of your choosing ? consider washable furnishings, places to hide, safe separation from household pets, and the practical arrangement of food, water, and cleaning supplies.\n\na floor plan and a short preparation list would be invaluable.\n\na fosterer who keeps a spare blanket ready",
+    "text": "my dear friend,\n\na small animal in need of temporary lodging is expected tomorrow, and i must prepare a room that offers safety and calm rather than a bewildering abundance of comforts. every newcomer arrives with a different history, and some need a great deal of time before they feel at ease.\n\nwould you design a quiet foster space for a domestic animal of your choosing ? consider washable furnishings, places to hide, safe separation from household pets, and the practical arrangement of food, water, and cleaning supplies.\n\na floor plan and a short preparation list would be invaluable.",
     "signature": "a fosterer who keeps a spare blanket ready"
   },
   {
@@ -4600,7 +4600,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "esteemed maker,",
-    "text": "esteemed maker,\n\nwhen i collect an animal for temporary care, i invariably discover that some ordinary article has been left behind. i should like a small travelling case in which the necessary supplies have proper places, rather than rattling about among my gloves and papers.\n\nmight you design a portable case for the non-medical essentials of animal fostering ? consider secure compartments, washable surfaces, identification papers, spare cloths, and the different needs of a short journey.\n\na sketch of the open case, with its contents neatly labelled, would be particularly agreeable.\n\na fosterer with a pocket full of forgotten notes",
+    "text": "esteemed maker,\n\nwhen i collect an animal for temporary care, i invariably discover that some ordinary article has been left behind. i should like a small travelling case in which the necessary supplies have proper places, rather than rattling about among my gloves and papers.\n\nmight you design a portable case for the non-medical essentials of animal fostering ? consider secure compartments, washable surfaces, identification papers, spare cloths, and the different needs of a short journey.\n\na sketch of the open case, with its contents neatly labelled, would be particularly agreeable.",
     "signature": "a fosterer with a pocket full of forgotten notes"
   },
   {
@@ -4614,7 +4614,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear correspondent,",
-    "text": "dear correspondent,\n\nour refuge has welcomed several temporary residents, and their individual habits are becoming difficult to remember without assistance. one dislikes sudden noises, another prefers a particular sleeping corner, and each has a different daily routine.\n\nwould you devise a kindly but practical record page for animals in foster care ? it should make room for their preferences, ordinary observations, supplies, important contacts, and the information that must accompany them when their care changes hands.\n\nyou may design a printable form or imagine a whole little register, taking care to keep private details appropriately protected.\n\nthe secretary of a refuge full of personalities",
+    "text": "dear correspondent,\n\nour refuge has welcomed several temporary residents, and their individual habits are becoming difficult to remember without assistance. one dislikes sudden noises, another prefers a particular sleeping corner, and each has a different daily routine.\n\nwould you devise a kindly but practical record page for animals in foster care ? it should make room for their preferences, ordinary observations, supplies, important contacts, and the information that must accompany them when their care changes hands.\n\nyou may design a printable form or imagine a whole little register, taking care to keep private details appropriately protected.",
     "signature": "the secretary of a refuge full of personalities"
   },
   {
@@ -4628,7 +4628,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "kind correspondent,",
-    "text": "kind correspondent,\n\na house rabbit in our care has been recovering under the guidance of an experienced animal professional. our part is to provide a clean, quiet environment and observe her carefully while she regains her usual confidence.\n\nmight you plan a comfortable temporary resting space for an animal recovering at home, following the care instructions supplied by its professional caretaker ? consider accessible food and water, gentle lighting, suitable flooring, hygiene, and a simple observation record.\n\ni am not asking for remedies, only for the small domestic arrangements that make patient care easier.\n\na rabbit's attendant who has learned to tread softly",
+    "text": "kind correspondent,\n\na house rabbit in our care has been recovering under the guidance of an experienced animal professional. our part is to provide a clean, quiet environment and observe her carefully while she regains her usual confidence.\n\nmight you plan a comfortable temporary resting space for an animal recovering at home, following the care instructions supplied by its professional caretaker ? consider accessible food and water, gentle lighting, suitable flooring, hygiene, and a simple observation record.\n\ni am not asking for remedies, only for the small domestic arrangements that make patient care easier.",
     "signature": "a rabbit's attendant who has learned to tread softly"
   },
   {
@@ -4642,7 +4642,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\none of our foster animals is leaving for a permanent home, and i should like the change to feel as familiar and manageable as possible. a few well-chosen belongings and clear notes may be more useful than any elaborate farewell.\n\nwould you devise a modest going-home parcel for a rescued companion animal ? consider familiar washable comforts, a practical list of ordinary supplies, the animal's routine, and a friendly handover note for its new caretakers.\n\nyou might draw the parcel, design the note, or plan the whole exchange from beginning to end.\n\na volunteer who finds goodbyes rather bittersweet",
+    "text": "my dear friend,\n\none of our foster animals is leaving for a permanent home, and i should like the change to feel as familiar and manageable as possible. a few well-chosen belongings and clear notes may be more useful than any elaborate farewell.\n\nwould you devise a modest going-home parcel for a rescued companion animal ? consider familiar washable comforts, a practical list of ordinary supplies, the animal's routine, and a friendly handover note for its new caretakers.\n\nyou might draw the parcel, design the note, or plan the whole exchange from beginning to end.",
     "signature": "a volunteer who finds goodbyes rather bittersweet"
   },
   {
@@ -4656,7 +4656,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear practical correspondent,",
-    "text": "dear practical correspondent,\n\nour small neighbourhood shelter has acquired many useful donations, but they are piled in such disorder that no one can find a clean towel when it is needed. i suspect a properly arranged cupboard would do more good than another generous parcel.\n\nmight you devise a storage and inventory system for the everyday supplies of an animal foster network ? think of washable bedding, food containers, cleaning articles, transport accessories, and clear labels for what is ready to use.\n\na drawing of the cupboard or a simple inventory sheet would be most welcome.\n\nthe organizer of a very untidy kindness",
+    "text": "dear practical correspondent,\n\nour small neighbourhood shelter has acquired many useful donations, but they are piled in such disorder that no one can find a clean towel when it is needed. i suspect a properly arranged cupboard would do more good than another generous parcel.\n\nmight you devise a storage and inventory system for the everyday supplies of an animal foster network ? think of washable bedding, food containers, cleaning articles, transport accessories, and clear labels for what is ready to use.\n\na drawing of the cupboard or a simple inventory sheet would be most welcome.",
     "signature": "the organizer of a very untidy kindness"
   },
   {
@@ -4670,7 +4670,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nwe are preparing a quiet nursery for a mother cat and her young, and i should like it to be comfortable without being crowded. the mother must feel secure and be able to attend to her kittens undisturbed, while we need to keep the surroundings clean and observe them discreetly.\n\nwould you design a sheltered nursery corner for a mother animal and her offspring, taking account of species-appropriate bedding, safe boundaries, warmth, hygiene, and the mother's freedom to withdraw ?\n\na labelled drawing would be a great help. any special health needs, of course, remain for a qualified professional.\n\nthe keeper of a room full of tiny footsteps",
+    "text": "my dear correspondent,\n\nwe are preparing a quiet nursery for a mother cat and her young, and i should like it to be comfortable without being crowded. the mother must feel secure and be able to attend to her kittens undisturbed, while we need to keep the surroundings clean and observe them discreetly.\n\nwould you design a sheltered nursery corner for a mother animal and her offspring, taking account of species-appropriate bedding, safe boundaries, warmth, hygiene, and the mother's freedom to withdraw ?\n\na labelled drawing would be a great help. any special health needs, of course, remain for a qualified professional.",
     "signature": "the keeper of a room full of tiny footsteps"
   },
   {
@@ -4684,7 +4684,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "dear thoughtful friend,",
-    "text": "dear thoughtful friend,\n\nthe arrival of young animals brings a surprising amount of ordinary work, and our farm cupboard has never been quite as orderly as i should wish. i would dearly like to prepare the non-medical supplies before the season begins.\n\nmight you design a neatly arranged nursery cupboard for a small farm, with suitable clean bedding, washable cloths, record sheets, and other everyday articles ? consider which things should be close at hand and how to keep them dry and ready.\n\nyou may choose the species and present your design as a shelf diagram or an annotated inventory.\n\na farmwife who would rather be prepared than hurried",
+    "text": "dear thoughtful friend,\n\nthe arrival of young animals brings a surprising amount of ordinary work, and our farm cupboard has never been quite as orderly as i should wish. i would dearly like to prepare the non-medical supplies before the season begins.\n\nmight you design a neatly arranged nursery cupboard for a small farm, with suitable clean bedding, washable cloths, record sheets, and other everyday articles ? consider which things should be close at hand and how to keep them dry and ready.\n\nyou may choose the species and present your design as a shelf diagram or an annotated inventory.",
     "signature": "a farmwife who would rather be prepared than hurried"
   },
   {
@@ -4698,7 +4698,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nthe youngest animals in our care seem to change between one morning and the next. i wish to keep a useful record of their development, yet i should also like to remember their first explorations and the peculiar habits that make each one unmistakable.\n\nwould you devise a growth-and-observation booklet for a litter or brood of your choosing ? include space for dates, ordinary milestones, individual markings, behaviour, and any concerns to share with the appropriate caretaker.\n\na sample page, perhaps with room for a tiny sketch, would be particularly charming.\n\na volunteer astonished by how quickly little paws grow",
+    "text": "my dear correspondent,\n\nthe youngest animals in our care seem to change between one morning and the next. i wish to keep a useful record of their development, yet i should also like to remember their first explorations and the peculiar habits that make each one unmistakable.\n\nwould you devise a growth-and-observation booklet for a litter or brood of your choosing ? include space for dates, ordinary milestones, individual markings, behaviour, and any concerns to share with the appropriate caretaker.\n\na sample page, perhaps with room for a tiny sketch, would be particularly charming.",
     "signature": "a volunteer astonished by how quickly little paws grow"
   },
   {
@@ -4712,7 +4712,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear friend,",
-    "text": "dear friend,\n\nour young ducklings have begun to investigate the world with tremendous enthusiasm and very little caution. i should like their first outdoor excursions to offer interesting things to discover without exposing them to hazards they cannot yet recognize.\n\nmight you design a supervised, age-appropriate exploration area for young farm animals ? consider secure boundaries, shade, suitable ground, shelter, safe water arrangements, and places where the little company may rest.\n\na sketch of the enclosure, with notes explaining your choices, would be most useful.\n\nthe keeper of ducklings who travel as one noisy procession",
+    "text": "dear friend,\n\nour young ducklings have begun to investigate the world with tremendous enthusiasm and very little caution. i should like their first outdoor excursions to offer interesting things to discover without exposing them to hazards they cannot yet recognize.\n\nmight you design a supervised, age-appropriate exploration area for young farm animals ? consider secure boundaries, shade, suitable ground, shelter, safe water arrangements, and places where the little company may rest.\n\na sketch of the enclosure, with notes explaining your choices, would be most useful.",
     "signature": "the keeper of ducklings who travel as one noisy procession"
   },
   {
@@ -4726,7 +4726,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nour foster nursery was arranged for a litter that could scarcely move about, but its residents have now become inquisitive explorers. i should like the room to grow with them, rather than replacing every article as their abilities change.\n\nwould you devise a series of simple nursery arrangements for the different stages of a young domestic animal's development ? show how resting places, boundaries, supervised play, and cleaning routines might be adapted safely as the creatures become more mobile.\n\na sequence of three little drawings would be delightful. please leave feeding and medical decisions to the professionals advising their care.\n\na fosterer who can no longer count the little paws at once",
+    "text": "my dear correspondent,\n\nour foster nursery was arranged for a litter that could scarcely move about, but its residents have now become inquisitive explorers. i should like the room to grow with them, rather than replacing every article as their abilities change.\n\nwould you devise a series of simple nursery arrangements for the different stages of a young domestic animal's development ? show how resting places, boundaries, supervised play, and cleaning routines might be adapted safely as the creatures become more mobile.\n\na sequence of three little drawings would be delightful. please leave feeding and medical decisions to the professionals advising their care.",
     "signature": "a fosterer who can no longer count the little paws at once"
   },
   {
@@ -4740,7 +4740,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "kind correspondent,",
-    "text": "kind correspondent,\n\nour refuge sometimes receives very young animals whose care requires prompt professional guidance and careful coordination among volunteers. when one caretaker leaves and another arrives, even the smallest forgotten detail may cause confusion.\n\nmight you devise a clear, reassuring handover sheet for a nursery caring for vulnerable young animals under qualified supervision ? consider contact details, prescribed instructions to be copied accurately, observation notes, cleaning tasks, and the questions that must be passed to the next shift.\n\ni should like it to be easy to read in a hurried moment, yet gentle enough to belong in our little nursery.\n\nthe keeper of the refuge's most important clipboard",
+    "text": "kind correspondent,\n\nour refuge sometimes receives very young animals whose care requires prompt professional guidance and careful coordination among volunteers. when one caretaker leaves and another arrives, even the smallest forgotten detail may cause confusion.\n\nmight you devise a clear, reassuring handover sheet for a nursery caring for vulnerable young animals under qualified supervision ? consider contact details, prescribed instructions to be copied accurately, observation notes, cleaning tasks, and the questions that must be passed to the next shift.\n\ni should like it to be easy to read in a hurried moment, yet gentle enough to belong in our little nursery.",
     "signature": "the keeper of the refuge's most important clipboard"
   },
   {
@@ -4754,7 +4754,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nthe staircase in a little cottage i have been asked to improve rises directly from the front parlour, stealing both daylight and a quite unreasonable portion of the floor. its owner insists that the old banister must remain, and i am inclined to agree.\n\nwould you examine this difficulty through a small floor plan or a few sketches, proposing a more gracious arrangement without sacrificing the cottage’s familiar character ? you may invent the dimensions and the household’s habits, provided the solution considers movement, light, and the ordinary carrying of things upstairs.\n\ni shall be especially interested in what you choose to preserve.\n\nan architect with a troublesome measuring tape",
+    "text": "my dear correspondent,\n\nthe staircase in a little cottage i have been asked to improve rises directly from the front parlour, stealing both daylight and a quite unreasonable portion of the floor. its owner insists that the old banister must remain, and i am inclined to agree.\n\nwould you examine this difficulty through a small floor plan or a few sketches, proposing a more gracious arrangement without sacrificing the cottage’s familiar character ? you may invent the dimensions and the household’s habits, provided the solution considers movement, light, and the ordinary carrying of things upstairs.\n\ni shall be especially interested in what you choose to preserve.",
     "signature": "an architect with a troublesome measuring tape"
   },
   {
@@ -4768,7 +4768,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "dear designer,",
-    "text": "dear designer,\n\nafter so many years spent in a lighthouse, i find that i cannot bear the thought of living anywhere without a view of the water. i have acquired a narrow strip of land above the harbour, where the wind is enthusiastic and the morning light is excellent.\n\nmight you devise a modest seaside dwelling for a retired keeper ? consider its outline, the placement of windows, a sheltered entrance, and some sensible defence against the weather. a little elevation and plan would be splendid, though a written description might serve equally well.\n\nplease allow me one good window from which to watch the boats.\n\na keeper who still watches the horizon",
+    "text": "dear designer,\n\nafter so many years spent in a lighthouse, i find that i cannot bear the thought of living anywhere without a view of the water. i have acquired a narrow strip of land above the harbour, where the wind is enthusiastic and the morning light is excellent.\n\nmight you devise a modest seaside dwelling for a retired keeper ? consider its outline, the placement of windows, a sheltered entrance, and some sensible defence against the weather. a little elevation and plan would be splendid, though a written description might serve equally well.\n\nplease allow me one good window from which to watch the boats.",
     "signature": "a keeper who still watches the horizon"
   },
   {
@@ -4782,7 +4782,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\nthe conservatory at the edge of our grounds has stood empty since the last gardener retired. its ironwork is sound in places and rather less convincing in others, while a splendid tiled floor remains beneath the dust. everyone has proposed demolishing it except me.\n\nwould you prepare a sympathetic scheme for bringing this old glasshouse back into use ? you might draw its elevations, plan a new arrangement of doors and benches, or consider which original features ought to be repaired and retained.\n\ni should like the finished place to feel useful again, rather than merely picturesque.\n\nthe conservatory’s determined defender",
+    "text": "my dear friend,\n\nthe conservatory at the edge of our grounds has stood empty since the last gardener retired. its ironwork is sound in places and rather less convincing in others, while a splendid tiled floor remains beneath the dust. everyone has proposed demolishing it except me.\n\nwould you prepare a sympathetic scheme for bringing this old glasshouse back into use ? you might draw its elevations, plan a new arrangement of doors and benches, or consider which original features ought to be repaired and retained.\n\ni should like the finished place to feel useful again, rather than merely picturesque.",
     "signature": "the conservatory’s determined defender"
   },
   {
@@ -4796,7 +4796,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "esteemed correspondent,",
-    "text": "esteemed correspondent,\n\nthe owners of a country house have discovered that their little corner turret is scarcely used, except by a family of spiders who appear quite satisfied with the arrangement. the stairs are narrow, the windows oddly placed, and the view is delightful.\n\ni have been asked to suggest a new purpose for this architectural curiosity. might you draw or describe an imaginative but reasonably workable conversion ? think about the room’s proportions, how one enters it, what furniture could fit, and how the existing windows might influence its use.\n\nthere is no obligation to evict the spiders in your drawings.\n\na surveyor with a weakness for peculiar rooms",
+    "text": "esteemed correspondent,\n\nthe owners of a country house have discovered that their little corner turret is scarcely used, except by a family of spiders who appear quite satisfied with the arrangement. the stairs are narrow, the windows oddly placed, and the view is delightful.\n\ni have been asked to suggest a new purpose for this architectural curiosity. might you draw or describe an imaginative but reasonably workable conversion ? think about the room’s proportions, how one enters it, what furniture could fit, and how the existing windows might influence its use.\n\nthere is no obligation to evict the spiders in your drawings.",
     "signature": "a surveyor with a weakness for peculiar rooms"
   },
   {
@@ -4810,7 +4810,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "kind friend,",
-    "text": "kind friend,\n\na family has asked me to design a small woodland retreat upon a clearing occupied by a beautiful old tree. they would rather build around it than disturb its roots, which presents a pleasant architectural puzzle.\n\nwould you devise a dwelling that respects the tree and makes thoughtful use of the surrounding site ? perhaps your design will include a courtyard, an unusual roofline, or a sheltered passage between rooms. consider the approach, the natural light, and the practical separation between building foundations and living roots.\n\ni would welcome a sketch showing the relationship between house and tree.\n\na builder who consults the trees first",
+    "text": "kind friend,\n\na family has asked me to design a small woodland retreat upon a clearing occupied by a beautiful old tree. they would rather build around it than disturb its roots, which presents a pleasant architectural puzzle.\n\nwould you devise a dwelling that respects the tree and makes thoughtful use of the surrounding site ? perhaps your design will include a courtyard, an unusual roofline, or a sheltered passage between rooms. consider the approach, the natural light, and the practical separation between building foundations and living roots.\n\ni would welcome a sketch showing the relationship between house and tree.",
     "signature": "a builder who consults the trees first"
   },
   {
@@ -4824,7 +4824,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear imaginative architect,",
-    "text": "my dear imaginative architect,\n\ni have been collecting descriptions of houses designed for their occupants rather than for fashion, and one page of my notebook remains stubbornly empty. it is reserved for a resident with an especially particular way of living.\n\nwould you invent such a resident and design a small home around their daily habits ? they might be a painter who follows the light, a bookbinder with a great many tools, or someone of your own invention. show how the plan, windows, storage, and circulation answer the needs you have imagined.\n\na few annotations explaining your choices would make the drawing all the more valuable.\n\na collector of homes and their inhabitants",
+    "text": "my dear imaginative architect,\n\ni have been collecting descriptions of houses designed for their occupants rather than for fashion, and one page of my notebook remains stubbornly empty. it is reserved for a resident with an especially particular way of living.\n\nwould you invent such a resident and design a small home around their daily habits ? they might be a painter who follows the light, a bookbinder with a great many tools, or someone of your own invention. show how the plan, windows, storage, and circulation answer the needs you have imagined.\n\na few annotations explaining your choices would make the drawing all the more valuable.",
     "signature": "a collector of homes and their inhabitants"
   },
   {
@@ -4838,7 +4838,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear decorator,",
-    "text": "my dear decorator,\n\nmy sitting room is pleasant enough in spring, but becomes quite cheerless in the darker months. i am not prepared to replace the furniture every season, however much my sister insists that this is the only solution.\n\nwould you devise a decorative scheme that allows one room to change gently through the year ? keep its principal furnishings in place, but consider movable textiles, lighting, colours, and small seasonal arrangements. a pair of sketches or a little sample board would help me see how the same room might acquire two different dispositions.\n\ni trust you will find a more economical answer than my sister’s.\n\na householder in pursuit of four seasons",
+    "text": "my dear decorator,\n\nmy sitting room is pleasant enough in spring, but becomes quite cheerless in the darker months. i am not prepared to replace the furniture every season, however much my sister insists that this is the only solution.\n\nwould you devise a decorative scheme that allows one room to change gently through the year ? keep its principal furnishings in place, but consider movable textiles, lighting, colours, and small seasonal arrangements. a pair of sketches or a little sample board would help me see how the same room might acquire two different dispositions.\n\ni trust you will find a more economical answer than my sister’s.",
     "signature": "a householder in pursuit of four seasons"
   },
   {
@@ -4852,7 +4852,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear correspondent,",
-    "text": "dear correspondent,\n\na decorator has asked for a modest book of wallpaper patterns suitable for rooms of quite different characters. unfortunately, every sample in my present catalogue seems determined to be the grandest in the house.\n\nmight you design a small family of coordinated wallpaper patterns, each intended for a different room ? consider scale, repetition, colour, and the relationship between a patterned wall and the furnishings before it. you may draw individual motifs, make repeating tiles, or assemble a miniature sample book with annotations.\n\ni would be grateful for at least one pattern that knows how to be quiet.\n\nan upholsterer surrounded by roses",
+    "text": "dear correspondent,\n\na decorator has asked for a modest book of wallpaper patterns suitable for rooms of quite different characters. unfortunately, every sample in my present catalogue seems determined to be the grandest in the house.\n\nmight you design a small family of coordinated wallpaper patterns, each intended for a different room ? consider scale, repetition, colour, and the relationship between a patterned wall and the furnishings before it. you may draw individual motifs, make repeating tiles, or assemble a miniature sample book with annotations.\n\ni would be grateful for at least one pattern that knows how to be quiet.",
     "signature": "an upholsterer surrounded by roses"
   },
   {
@@ -4866,7 +4866,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\ni have rented a narrow room above my bookshop and intend to make it available to readers. there are two windows, an obstinate fireplace, and enough shelving to threaten the comfort of every chair.\n\nwould you propose a furnishing plan for this little reading room ? consider places to sit, the reach of daylight, artificial lighting, accessible shelves, and a quiet corner for someone who prefers to read alone. you may draw a measured arrangement or create a decorative scheme with materials and colours.\n\nabove all, i hope the room will invite people to linger without feeling obliged to purchase anything.\n\na bookseller with more volumes than chairs",
+    "text": "my dear friend,\n\ni have rented a narrow room above my bookshop and intend to make it available to readers. there are two windows, an obstinate fireplace, and enough shelving to threaten the comfort of every chair.\n\nwould you propose a furnishing plan for this little reading room ? consider places to sit, the reach of daylight, artificial lighting, accessible shelves, and a quiet corner for someone who prefers to read alone. you may draw a measured arrangement or create a decorative scheme with materials and colours.\n\nabove all, i hope the room will invite people to linger without feeling obliged to purchase anything.",
     "signature": "a bookseller with more volumes than chairs"
   },
   {
@@ -4880,7 +4880,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "dear resourceful designer,",
-    "text": "dear resourceful designer,\n\none of our inn’s guest chambers has a sloping ceiling, a shallow alcove, and a door positioned exactly where a sensible wardrobe ought to stand. visitors find the room charming until they attempt to unpack.\n\nwould you arrange this difficult little interior so that it feels welcoming and works properly ? perhaps you could design fitted storage, reposition the bed, or make the alcove useful. please consider movement around the furniture, lighting, and a restrained decorative palette appropriate to a country inn.\n\ni am particularly curious whether the awkward alcove might become the room’s best feature.\n\nan innkeeper tired of apologising for the wardrobe",
+    "text": "dear resourceful designer,\n\none of our inn’s guest chambers has a sloping ceiling, a shallow alcove, and a door positioned exactly where a sensible wardrobe ought to stand. visitors find the room charming until they attempt to unpack.\n\nwould you arrange this difficult little interior so that it feels welcoming and works properly ? perhaps you could design fitted storage, reposition the bed, or make the alcove useful. please consider movement around the furniture, lighting, and a restrained decorative palette appropriate to a country inn.\n\ni am particularly curious whether the awkward alcove might become the room’s best feature.",
     "signature": "an innkeeper tired of apologising for the wardrobe"
   },
   {
@@ -4894,7 +4894,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\nan old drawing room has come into my care, with faded paint, a handsome mantelpiece, and several layers of decoration belonging to different generations. its owner wishes to restore its dignity without turning it into a museum.\n\nwould you prepare a sympathetic decorative proposal ? choose a period or architectural character to guide your decisions, then consider which existing details deserve preservation and which furnishings might sit comfortably beside them. a mood board, room elevation, or annotated collection of materials would be most useful.\n\ni should be pleased if a little evidence of ordinary life remained visible.\n\na curator who distrusts rooms without footprints",
+    "text": "my dear correspondent,\n\nan old drawing room has come into my care, with faded paint, a handsome mantelpiece, and several layers of decoration belonging to different generations. its owner wishes to restore its dignity without turning it into a museum.\n\nwould you prepare a sympathetic decorative proposal ? choose a period or architectural character to guide your decisions, then consider which existing details deserve preservation and which furnishings might sit comfortably beside them. a mood board, room elevation, or annotated collection of materials would be most useful.\n\ni should be pleased if a little evidence of ordinary life remained visible.",
     "signature": "a curator who distrusts rooms without footprints"
   },
   {
@@ -4908,7 +4908,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dearest friend,",
-    "text": "dearest friend,\n\nmy mother has finally agreed that the spare corner beside the window might become a place for sewing, drawing, and the repairing of small household articles. the trouble is that each pursuit requires a different collection of things, and the corner is decidedly small.\n\nwould you design a compact creative workspace with suitable storage, a useful work surface, and thoughtful lighting ? perhaps you might invent a piece of transforming furniture or arrange the corner as a tiny interior study.\n\ni should like it to be beautiful, certainly, but beautiful in the manner of things that are actually used.\n\na daughter with a basket of unfinished projects",
+    "text": "dearest friend,\n\nmy mother has finally agreed that the spare corner beside the window might become a place for sewing, drawing, and the repairing of small household articles. the trouble is that each pursuit requires a different collection of things, and the corner is decidedly small.\n\nwould you design a compact creative workspace with suitable storage, a useful work surface, and thoughtful lighting ? perhaps you might invent a piece of transforming furniture or arrange the corner as a tiny interior study.\n\ni should like it to be beautiful, certainly, but beautiful in the manner of things that are actually used.",
     "signature": "a daughter with a basket of unfinished projects"
   },
   {
@@ -4922,7 +4922,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear restorer,",
-    "text": "my dear restorer,\n\naunt florence has left me her childhood dollhouse, a narrow three-storey building with a faded painted façade and several rooms papered in quite extraordinary patterns. one staircase is missing, and the roof has begun to lift at a corner.\n\nwould you plan a sympathetic restoration of a dollhouse of your own imagining ? decide what should be repaired, reproduced, or left as evidence of its history. you might draw an inventory, prepare a room-by-room scheme, or design a replacement architectural detail at a consistent scale.\n\ni should hate to make it so new that aunt florence would not recognise it.\n\nthe grateful heir of a very small house",
+    "text": "my dear restorer,\n\naunt florence has left me her childhood dollhouse, a narrow three-storey building with a faded painted façade and several rooms papered in quite extraordinary patterns. one staircase is missing, and the roof has begun to lift at a corner.\n\nwould you plan a sympathetic restoration of a dollhouse of your own imagining ? decide what should be repaired, reproduced, or left as evidence of its history. you might draw an inventory, prepare a room-by-room scheme, or design a replacement architectural detail at a consistent scale.\n\ni should hate to make it so new that aunt florence would not recognise it.",
     "signature": "the grateful heir of a very small house"
   },
   {
@@ -4936,7 +4936,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dear fellow designer,",
-    "text": "dear fellow designer,\n\na collector has commissioned a little townhouse and has supplied only two instructions : it must be elegant, and its rooms must be possible to furnish. this second requirement is more troublesome than it sounds when every staircase and doorway consumes precious inches.\n\nwould you devise the principal plan and façade of a miniature townhouse at a scale of your choosing ? think about floor heights, openings, access to the rooms, and the relationship between the miniature building and the furniture it will eventually hold.\n\na carefully labelled elevation would be an excellent beginning.\n\nan architect with a very short ruler",
+    "text": "dear fellow designer,\n\na collector has commissioned a little townhouse and has supplied only two instructions : it must be elegant, and its rooms must be possible to furnish. this second requirement is more troublesome than it sounds when every staircase and doorway consumes precious inches.\n\nwould you devise the principal plan and façade of a miniature townhouse at a scale of your choosing ? think about floor heights, openings, access to the rooms, and the relationship between the miniature building and the furniture it will eventually hold.\n\na carefully labelled elevation would be an excellent beginning.",
     "signature": "an architect with a very short ruler"
   },
   {
@@ -4950,7 +4950,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear inventive friend,",
-    "text": "my dear inventive friend,\n\ni have been given a plain wooden box and challenged to make an entire interior within it. the box is not large, but i suspect that a convincing window, a few well-placed furnishings, and a little patience might make it seem considerably deeper.\n\nwould you design a miniature room box inspired by a place you would enjoy visiting ? consider its viewing angle, the arrangement of walls and floor, the scale of its contents, and the use of light or perspective to suggest space. a drawing or cardboard mock-up would be quite sufficient.\n\ni am eager to discover how much atmosphere can fit inside so little timber.\n\na maker of rooms that travel",
+    "text": "my dear inventive friend,\n\ni have been given a plain wooden box and challenged to make an entire interior within it. the box is not large, but i suspect that a convincing window, a few well-placed furnishings, and a little patience might make it seem considerably deeper.\n\nwould you design a miniature room box inspired by a place you would enjoy visiting ? consider its viewing angle, the arrangement of walls and floor, the scale of its contents, and the use of light or perspective to suggest space. a drawing or cardboard mock-up would be quite sufficient.\n\ni am eager to discover how much atmosphere can fit inside so little timber.",
     "signature": "a maker of rooms that travel"
   },
   {
@@ -4964,7 +4964,7 @@ window.atelierLetters = [
       "warm-bright"
     ],
     "salutation": "dearest correspondent,",
-    "text": "dearest correspondent,\n\nthe little house upon my worktable has a respectable kitchen and an excellent parlour, yet its inhabitants must apparently keep every plant on a windowsill. i have resolved to add a conservatory, although the rear wall offers very little room.\n\nwould you design a miniature glasshouse or garden room to accompany an existing dollhouse ? you may invent the house and choose the scale, but consider how the addition joins the original building, how its glazing might be represented, and where the tiniest plants could stand.\n\nplease leave just enough room for a chair and an afternoon cup of tea.\n\na gardener of very small estates",
+    "text": "dearest correspondent,\n\nthe little house upon my worktable has a respectable kitchen and an excellent parlour, yet its inhabitants must apparently keep every plant on a windowsill. i have resolved to add a conservatory, although the rear wall offers very little room.\n\nwould you design a miniature glasshouse or garden room to accompany an existing dollhouse ? you may invent the house and choose the scale, but consider how the addition joins the original building, how its glazing might be represented, and where the tiniest plants could stand.\n\nplease leave just enough room for a chair and an afternoon cup of tea.",
     "signature": "a gardener of very small estates"
   },
   {
@@ -4978,7 +4978,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "my dear correspondent,",
-    "text": "my dear correspondent,\n\na young collector wishes to carry a little dollhouse between two homes. the usual solid construction would be inconvenient, and i have been wondering whether a house might fold or close like a cabinet without damaging its rooms.\n\nwould you devise a portable miniature dwelling, with particular attention to hinges, closures, protected furnishings, and the manner in which its rooms open for play or display ? a sequence of sketches showing the house closed and unfolded would be most helpful.\n\nit must remain a proper little home, even when travelling in the luggage.\n\na joiner with an interest in folding things",
+    "text": "my dear correspondent,\n\na young collector wishes to carry a little dollhouse between two homes. the usual solid construction would be inconvenient, and i have been wondering whether a house might fold or close like a cabinet without damaging its rooms.\n\nwould you devise a portable miniature dwelling, with particular attention to hinges, closures, protected furnishings, and the manner in which its rooms open for play or display ? a sequence of sketches showing the house closed and unfolded would be most helpful.\n\nit must remain a proper little home, even when travelling in the luggage.",
     "signature": "a joiner with an interest in folding things"
   },
   {
@@ -4992,7 +4992,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "dear imaginative architect,",
-    "text": "dear imaginative architect,\n\nwhile examining an old writing cabinet, i discovered a shallow compartment concealed behind a carved panel. it is just large enough, i think, to contain a miniature room, provided its designer is not extravagant with the furniture.\n\nwould you imagine a secret dwelling or single room hidden within an ordinary household object ? choose its inhabitant, decide how the door is discovered, and plan the interior so that its scale and construction make sense. you might draw a cutaway view or build a little paper model.\n\ni confess that i am especially fond of doors whose existence is not immediately apparent.\n\na collector who always checks behind panels",
+    "text": "dear imaginative architect,\n\nwhile examining an old writing cabinet, i discovered a shallow compartment concealed behind a carved panel. it is just large enough, i think, to contain a miniature room, provided its designer is not extravagant with the furniture.\n\nwould you imagine a secret dwelling or single room hidden within an ordinary household object ? choose its inhabitant, decide how the door is discovered, and plan the interior so that its scale and construction make sense. you might draw a cutaway view or build a little paper model.\n\ni confess that i am especially fond of doors whose existence is not immediately apparent.",
     "signature": "a collector who always checks behind panels"
   },
   {
@@ -5006,7 +5006,7 @@ window.atelierLetters = [
       "cold-frosty"
     ],
     "salutation": "my dear craftsperson,",
-    "text": "my dear craftsperson,\n\ni have received a request for a writing desk small enough to stand in a dollhouse study, yet complete with drawers and compartments for its owner’s papers. my apprentice insists that a desk so tiny cannot possibly be useful. naturally, i should like to prove him wrong.\n\nwould you design a miniature writing desk at a scale of your choosing ? consider its proportions, materials, joints or construction methods, and which parts might genuinely open. drawings, paper prototypes, or a finished model would all be welcome.\n\nplease do not forget a little space for the inkstand.\n\na cabinetmaker with exceedingly small ambitions",
+    "text": "my dear craftsperson,\n\ni have received a request for a writing desk small enough to stand in a dollhouse study, yet complete with drawers and compartments for its owner’s papers. my apprentice insists that a desk so tiny cannot possibly be useful. naturally, i should like to prove him wrong.\n\nwould you design a miniature writing desk at a scale of your choosing ? consider its proportions, materials, joints or construction methods, and which parts might genuinely open. drawings, paper prototypes, or a finished model would all be welcome.\n\nplease do not forget a little space for the inkstand.",
     "signature": "a cabinetmaker with exceedingly small ambitions"
   },
   {
@@ -5020,7 +5020,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "dearest correspondent,",
-    "text": "dearest correspondent,\n\nthe miniature drawing room i am furnishing has three windows and not a single curtain. i have a drawer full of beautiful fabric scraps, but many are much too heavy to fall naturally at such a reduced scale.\n\nwould you devise a set of miniature window dressings, paying attention to fabric weight, fullness, hanging methods, and the character of the room ? you might experiment with tiny samples, draw alternative treatments, or make a single carefully finished curtain.\n\ni should be delighted if the windows looked dressed rather than disguised beneath a mountain of lace.\n\na seamstress who measures in whispers",
+    "text": "dearest correspondent,\n\nthe miniature drawing room i am furnishing has three windows and not a single curtain. i have a drawer full of beautiful fabric scraps, but many are much too heavy to fall naturally at such a reduced scale.\n\nwould you devise a set of miniature window dressings, paying attention to fabric weight, fullness, hanging methods, and the character of the room ? you might experiment with tiny samples, draw alternative treatments, or make a single carefully finished curtain.\n\ni should be delighted if the windows looked dressed rather than disguised beneath a mountain of lace.",
     "signature": "a seamstress who measures in whispers"
   },
   {
@@ -5034,7 +5034,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear friend,",
-    "text": "my dear friend,\n\na dollhouse library has acquired its shelves but no books, a situation that seems almost indecent to a bookbinder. the owner would like volumes of different sizes, some plainly bound and others handsome enough to leave upon a reading table.\n\nwould you design a small collection of miniature books ? consider their scale, covers, spines, page blocks, and the impression of a library assembled over many years. they may be functional little books, convincing dummies, or illustrated designs for future making.\n\ni hope at least one volume will appear to have been read very often.\n\na bookbinder of abbreviated editions",
+    "text": "my dear friend,\n\na dollhouse library has acquired its shelves but no books, a situation that seems almost indecent to a bookbinder. the owner would like volumes of different sizes, some plainly bound and others handsome enough to leave upon a reading table.\n\nwould you design a small collection of miniature books ? consider their scale, covers, spines, page blocks, and the impression of a library assembled over many years. they may be functional little books, convincing dummies, or illustrated designs for future making.\n\ni hope at least one volume will appear to have been read very often.",
     "signature": "a bookbinder of abbreviated editions"
   },
   {
@@ -5048,7 +5048,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "kind correspondent,",
-    "text": "kind correspondent,\n\na collector has asked me to upholster a miniature armchair, and i have discovered that the smallest cushions are sometimes the most obstinate. a fabric that looks delicate in the hand may resemble a carpet once placed upon a tiny seat.\n\nwould you design a miniature upholstered chair, considering its frame, padding, fabric pattern, and the thickness of every visible edge ? you may make a prototype, prepare a measured drawing, or experiment with a selection of suitable textiles.\n\ni should be grateful for a chair that looks comfortable without becoming quite as round as a pincushion.\n\nan upholsterer with a magnifying glass",
+    "text": "kind correspondent,\n\na collector has asked me to upholster a miniature armchair, and i have discovered that the smallest cushions are sometimes the most obstinate. a fabric that looks delicate in the hand may resemble a carpet once placed upon a tiny seat.\n\nwould you design a miniature upholstered chair, considering its frame, padding, fabric pattern, and the thickness of every visible edge ? you may make a prototype, prepare a measured drawing, or experiment with a selection of suitable textiles.\n\ni should be grateful for a chair that looks comfortable without becoming quite as round as a pincushion.",
     "signature": "an upholsterer with a magnifying glass"
   },
   {
@@ -5062,7 +5062,7 @@ window.atelierLetters = [
       "sunny-mild"
     ],
     "salutation": "my dear designer,",
-    "text": "my dear designer,\n\nthe parlour in our miniature house is beautifully furnished but looks rather gloomy after sunset. its owner desires an old-fashioned lamp, preferably one with a graceful shade, though there is scarcely room for a proper candlestick.\n\nwould you design a miniature light fitting inspired by a period or style you admire ? think about the proportions of its base and shade, the materials that might imitate glass or metal, and how it could be displayed safely. a non-working model or drawing would be perfectly acceptable ; any electrical version should use appropriate low-voltage components.\n\ni am hoping for elegance rather than a great blaze of illumination.\n\na merchant of modest little lights",
+    "text": "my dear designer,\n\nthe parlour in our miniature house is beautifully furnished but looks rather gloomy after sunset. its owner desires an old-fashioned lamp, preferably one with a graceful shade, though there is scarcely room for a proper candlestick.\n\nwould you design a miniature light fitting inspired by a period or style you admire ? think about the proportions of its base and shade, the materials that might imitate glass or metal, and how it could be displayed safely. a non-working model or drawing would be perfectly acceptable ; any electrical version should use appropriate low-voltage components.\n\ni am hoping for elegance rather than a great blaze of illumination.",
     "signature": "a merchant of modest little lights"
   },
   {
@@ -5076,7 +5076,7 @@ window.atelierLetters = [
       "rainy-overcast"
     ],
     "salutation": "dear observant friend,",
-    "text": "dear observant friend,\n\ni have made a miniature kitchen cupboard, and it looks quite forlorn with nothing upon its shelves. a home, even a very small one, ought to possess the familiar articles that suggest someone has been living there.\n\nwould you devise a collection of miniature household objects for a room of your choosing ? perhaps crockery, folded linens, sewing things, pantry jars, or another assortment suited to its inhabitants. consider materials, scale, signs of use, and how the objects might be arranged without overcrowding the space.\n\ni should particularly enjoy one little object whose presence tells a story.\n\nthe keeper of a cupboard awaiting its contents",
+    "text": "dear observant friend,\n\ni have made a miniature kitchen cupboard, and it looks quite forlorn with nothing upon its shelves. a home, even a very small one, ought to possess the familiar articles that suggest someone has been living there.\n\nwould you devise a collection of miniature household objects for a room of your choosing ? perhaps crockery, folded linens, sewing things, pantry jars, or another assortment suited to its inhabitants. consider materials, scale, signs of use, and how the objects might be arranged without overcrowding the space.\n\ni should particularly enjoy one little object whose presence tells a story.",
     "signature": "the keeper of a cupboard awaiting its contents"
   }
 ];
