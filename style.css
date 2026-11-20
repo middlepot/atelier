@@ -299,6 +299,60 @@ button:hover{background:#ece6e3}.status{text-align:center;margin:20px 0 10px}
   background: #ccbcba;
 }
 
+.weather-picker{position:relative;display:inline-block;min-width:157px}
+.weather-picker.weather-ready #weather{display:none}
+.weather-picker .weather-trigger{
+  display:flex;align-items:center;justify-content:space-between;gap:15px;
+  width:100%;padding:9px 12px;background:#f8f5f3;
+  border:1px solid #d1c3c1;border-radius:6px;
+  color:#9c8c8b;text-align:left;line-height:1.7;
+}
+.weather-picker .weather-trigger[hidden],.weather-picker .weather-menu[hidden]{display:none}
+.weather-picker .weather-trigger:hover,.weather-picker .weather-trigger[aria-expanded="true"]{background:#f5f0ef}
+.weather-chevron{width:7px;height:7px;flex:none;border-right:1px solid #967e7a;border-bottom:1px solid #9c8c89;transform:rotate(45deg) translateY(-2px)}
+.weather-picker .weather-menu{
+  position:absolute;z-index:30;left:0;right:0;top:calc(100% + 2px);
+  padding:3px;background:#fffaf7;border:1px solid #d7c4c1;
+  border-radius:5px;box-shadow:0 5px 13px #9e8d8d22;
+}
+.weather-picker .weather-option{
+  display:block;width:100%;border:0;border-radius:3px;
+  background:transparent;color:#947b79;text-align:left;
+  padding:7px 9px;line-height:1.45;
+}
+.weather-picker .weather-option:hover,
+.weather-picker .weather-option:focus-visible{background:#e9dcd8;color:#8b7d7c;outline:none}
+.weather-picker .weather-option[aria-selected="true"]{background:#dfd6d4;color:#8b7d7c}
+
+.bookmark-completion-card{
+  position:relative;
+  box-sizing:border-box;
+  text-align:center;
+    border: 60px solid transparent;
+    border-image-source: url('./img/certificate.png');
+    border-image-slice: 25% fill;
+    border-image-repeat: round;
+    background-clip: padding-box;
+    background-color: transparent;
+  color:#776d68;
+}
+.bookmark-completion-card[hidden]{display:none}
+.bookmark-completion-card p{margin:0 auto}
+.bookmark-completion-card .completion-atelier{font-size:.75rem;letter-spacing:.08em;color:#9c8580;margin-bottom:12px}
+.bookmark-completion-card .completion-statement{font-size:.85rem;line-height:1.8;}
+.bookmark-completion-card .completion-description{font-size:.79rem;font-style:italic;line-height:1.65;color:#9b8781;margin-top:13px;}
+
+.bookmark-completion-card .completion-seal{
+  position:absolute;
+  width:92px;
+  height:auto;
+  right:-60px;
+  bottom:-60px;
+  pointer-events:none;
+  z-index:1;
+}
+
+
 
 
 @media(max-width:600px){
@@ -345,33 +399,28 @@ body{
     margin:0 auto;
     width:100%;
     }
+  
 .packages{
     width:80%;
     height:auto;
     margin:0 auto;
 }
+.bookmark-completion-card{
+    border: 40px solid transparent;
+    border-image-source: url('./img/certificate.png');
+    border-image-slice: 25% fill;
+    border-image-repeat: round;
+    background-clip: padding-box;
+    background-color: transparent;
 }
-.weather-picker{position:relative;display:inline-block;min-width:157px}
-.weather-picker.weather-ready #weather{display:none}
-.weather-picker .weather-trigger{
-  display:flex;align-items:center;justify-content:space-between;gap:15px;
-  width:100%;padding:9px 12px;background:#f8f5f3;
-  border:1px solid #d1c3c1;border-radius:6px;
-  color:#9c8c8b;text-align:left;line-height:1.7;
+.bookmark-completion-card .completion-seal{
+  position:absolute;
+  width:70px;
+  height:auto;
+  right:-50px;
+  bottom:-50px;
+  pointer-events:none;
+  z-index:1;
 }
-.weather-picker .weather-trigger[hidden],.weather-picker .weather-menu[hidden]{display:none}
-.weather-picker .weather-trigger:hover,.weather-picker .weather-trigger[aria-expanded="true"]{background:#f5f0ef}
-.weather-chevron{width:7px;height:7px;flex:none;border-right:1px solid #967e7a;border-bottom:1px solid #9c8c89;transform:rotate(45deg) translateY(-2px)}
-.weather-picker .weather-menu{
-  position:absolute;z-index:30;left:0;right:0;top:calc(100% + 2px);
-  padding:3px;background:#fffaf7;border:1px solid #d7c4c1;
-  border-radius:5px;box-shadow:0 5px 13px #9e8d8d22;
+
 }
-.weather-picker .weather-option{
-  display:block;width:100%;border:0;border-radius:3px;
-  background:transparent;color:#947b79;text-align:left;
-  padding:7px 9px;line-height:1.45;
-}
-.weather-picker .weather-option:hover,
-.weather-picker .weather-option:focus-visible{background:#e9dcd8;color:#8b7d7c;outline:none}
-.weather-picker .weather-option[aria-selected="true"]{background:#dfd6d4;color:#8b7d7c}

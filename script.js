@@ -24,7 +24,7 @@ try {
     bookmarks = raw.filter(item => {
       if (!item || !Number.isInteger(item.id) || !byId.has(item.id) || seen.has(item.id)) return false;
       seen.add(item.id); return true;
-    }).map(item => ({id:item.id, note:typeof item.note === "string" ? item.note.slice(0,2000) : ""}));
+    }).map(item => ({id:item.id, note:typeof item.note === "string" ? item.note.slice(0,2000) : "", completed:item.completed === true}));
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(bookmarks));
 } catch {
@@ -65,7 +65,7 @@ function displayLetter(selected) {
 }
 function showLetter() { displayLetter(chooseLetter(letters, weatherSelect.value)); }
 function renderBookmarks() {
-  bookmarkCount.textContent = `${bookmarks.length} saved`;
+  bookmarkCount.textContent = `${bookmarks.length} saved · ${bookmarks.filter(item => item.completed).length} completed`;
   bookmarkList.replaceChildren();
   if (!bookmarks.length) {
     const empty = document.createElement("p");
@@ -93,20 +93,45 @@ function renderBookmarks() {
       bookmarks = bookmarks.filter(entry => entry.id !== item.id);
       saveBookmarks(); renderBookmarks(); updateBookmarkButton();
     });
-    tools.append(remove);
     const note = document.createElement("textarea"); note.className = "bookmark-notes";
     note.placeholder = "a little note to myself ..";
     note.setAttribute("aria-label", `personal note for ${letter.title}`);
     note.maxLength = 2000; note.value = item.note;
     note.addEventListener("input", () => { item.note = note.value; saveBookmarks(); });
-    wrapper.append(open,meta,tools,note); bookmarkList.append(wrapper);
+    const completionButton = document.createElement("button");
+    completionButton.type = "button";
+    completionButton.className = "bookmark-completion-toggle";
+    tools.append(remove, completionButton);
+    const certificate = document.createElement("div");
+    certificate.className = "bookmark-completion-card";
+    certificate.innerHTML = `<p class="completion-atelier">the occasional atelier</p>` +
+      `<p class="completion-statement">commission no. ${String(letter.id).padStart(3,"0")} has been duly completed by the attending designer of miscellaneous arts.</p>` +
+      `<p class="completion-description">designs, studies &amp; curious crafts in the useful, decorative and imaginative arts</p>` +
+      `<img class="completion-seal" src="./img/seal.png" alt="" aria-hidden="true">`;
+    function syncCompletion() {
+      completionButton.textContent = item.completed ? "mark as unfinished" : "mark as completed";
+      completionButton.setAttribute("aria-pressed", String(item.completed));
+      completionButton.setAttribute("aria-expanded", String(item.completed));
+      certificate.hidden = !item.completed;
+    }
+    certificate.id = `completion-card-${item.id}`;
+    completionButton.setAttribute("aria-controls", certificate.id);
+    completionButton.setAttribute("aria-label", `toggle completion of ${letter.title}`);
+    completionButton.addEventListener("click", () => {
+      item.completed = !item.completed;
+      saveBookmarks();
+      syncCompletion();
+      bookmarkCount.textContent = `${bookmarks.length} saved · ${bookmarks.filter(entry => entry.completed).length} completed`;
+    });
+    syncCompletion();
+    wrapper.append(open,meta,tools,note,certificate); bookmarkList.append(wrapper);
   });
 }
 bookmarkButton.addEventListener("click", () => {
   if (!currentLetter) return;
   const existing = bookmarks.find(item => item.id === currentLetter.id);
   if (existing) bookmarks = bookmarks.filter(item => item.id !== currentLetter.id);
-  else bookmarks.unshift({id:currentLetter.id,note:""});
+  else bookmarks.unshift({id:currentLetter.id,note:"",completed:false});
   saveBookmarks(); renderBookmarks(); updateBookmarkButton();
 });
 nextButton.addEventListener("click", showLetter);
