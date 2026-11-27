@@ -13,6 +13,26 @@ const bookmarkCount = document.querySelector("#bookmark-count");
 const storageNote = document.querySelector("#bookmark-storage-note");
 const STORAGE_KEY = "occasional-atelier-bookmarks-v1";
 const byId = new Map(letters.map(letter => [letter.id, letter]));
+const slugify = title => title.normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+  .toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const bySlug = new Map();
+const slugById = new Map();
+letters.forEach(letter => {
+  const base = slugify(letter.title) || `commission-${letter.id}`;
+  let slug = base;
+  while (bySlug.has(slug)) slug += `-${letter.id}`;
+  bySlug.set(slug, letter);
+  slugById.set(letter.id, slug);
+});
+function letterFromURL() {
+  return bySlug.get(new URL(location.href).searchParams.get("letter"));
+}
+function updateLetterURL(letter, mode) {
+  const url = new URL(location.href);
+  if (letter) url.searchParams.set("letter", slugById.get(letter.id));
+  else url.searchParams.delete("letter");
+  if (url.href !== location.href) history[mode === "push" ? "pushState" : "replaceState"](null, "", url);
+}
 let currentLetter = null;
 let bookmarks = [];
 let storageAvailable = true;
@@ -48,8 +68,9 @@ function updateBookmarkButton() {
   bookmarkButton.setAttribute("aria-label", saved ? "remove bookmark from this letter" : "bookmark this letter");
   bookmarkButton.disabled = !currentLetter;
 }
-function displayLetter(selected) {
+function displayLetter(selected, mode = "push") {
   currentLetter = selected;
+  if (mode !== "none") updateLetterURL(selected, mode);
   if (!selected) {
     statusElement.textContent = "No letters match this weather yet.";
     invitationElement.textContent = "";
@@ -63,7 +84,13 @@ function displayLetter(selected) {
     `<p class="signature"><em>${escapeHTML(selected.signature)}</em></p>`;
   updateBookmarkButton();
 }
-function showLetter() { displayLetter(chooseLetter(letters, weatherSelect.value)); }
+function showLetter(mode = "push") { displayLetter(chooseLetter(letters, weatherSelect.value), mode); }
+function openSpecificLetter(letter, mode) {
+  if (!letter.weather.includes(weatherSelect.value)) {
+    weatherSelect.value = letter.weather.find(value => Array.from(weatherSelect.options).some(option => option.value === value)) || weatherSelect.value;
+  }
+  displayLetter(letter, mode);
+}
 function renderBookmarks() {
   bookmarkCount.textContent = `${bookmarks.length} saved · ${bookmarks.filter(item => item.completed).length} completed`;
   bookmarkList.replaceChildren();
@@ -80,7 +107,8 @@ function renderBookmarks() {
     open.className = "bookmark-name"; open.type = "button";
     open.textContent = letter.title; open.title = "";
     open.addEventListener("click", () => {
-      displayLetter(letter);
+      openSpecificLetter(letter, "push");
+      syncWeatherMenu();
       statusElement.scrollIntoView({behavior:"smooth",block:"start"});
     });
     const meta = document.createElement("p"); meta.className = "bookmark-meta";
@@ -135,16 +163,14 @@ bookmarkButton.addEventListener("click", () => {
   saveBookmarks(); renderBookmarks(); updateBookmarkButton();
 });
 nextButton.addEventListener("click", showLetter);
-// Choose a new weather condition when the page opens or is refreshed.
-// The "another letter" button uses the current selection without changing it.
 const weatherOptions = Array.from(weatherSelect.options).filter(option => !option.disabled);
 weatherSelect.value = weatherOptions[Math.floor(Math.random() * weatherOptions.length)].value;
-// Manually choosing a different weather condition also brings a matching letter.
 weatherSelect.addEventListener("change", showLetter);
-showLetter(); renderBookmarks();
+const linkedLetter = letterFromURL();
+if (linkedLetter) openSpecificLetter(linkedLetter, "replace");
+else showLetter("replace");
+renderBookmarks();
 
-// Replace the operating-system dropdown with a gently coloured menu.
-// Keep the original select as the source of truth for letter selection.
 const picker = document.querySelector(".weather-picker");
 const trigger = document.querySelector("#weather-trigger");
 const valueLabel = document.querySelector("#weather-value");
@@ -212,5 +238,11 @@ document.addEventListener("pointerdown", event => {
   if (!picker.contains(event.target)) closeWeatherMenu();
 });
 weatherSelect.addEventListener("change", syncWeatherMenu);
+window.addEventListener("popstate", () => {
+  const linked = letterFromURL();
+  if (linked) openSpecificLetter(linked, "none");
+  else showLetter("replace");
+  syncWeatherMenu();
+});
 
 })();
